@@ -1,0 +1,30 @@
+{"nct": "NCT00856765", "skip": "mislinked"}
+{"nct": "NCT07315022", "skip": "routine_care"}
+{"nct": "NCT02997059", "headline": "An antifungal drug tested after surgery for Crohn's disease", "why": "Many people with Crohn's disease carry antibodies against baker's yeast (ASCA), hinting that fungi in the gut may play a part. Fluconazole kills yeast.", "who": "Adults who had just had part of the bowel removed for Crohn's disease.", "how": "Participants took fluconazole or a placebo after surgery.", "measured": "levels of anti-yeast antibodies (ASCA) after six months", "_drafted": "2026-12-16"}
+{"nct": "NCT00083824", "skip": "not_surprising"}
+{"nct": "NCT03331055", "skip": "not_surprising"}
+{"nct": "NCT01564394", "headline": "Qigong tested for fatigue in older prostate cancer survivors", "why": "Qigong is a Chinese practice of slow, gentle movement and breathing. Fatigue can linger for years after prostate cancer treatment, and strenuous exercise is hard for many older men.", "who": "Older men with fatigue after prostate cancer.", "how": "Participants attended qigong classes or sham qigong (stretching) twice a week for twelve weeks, plus home sessions.", "measured": "how many people stayed in the study for thirteen weeks", "_drafted": "2026-12-16"}
+{"nct": "NCT01335932", "headline": "An antiviral drug tested in people on ventilators with lung failure", "why": "Cytomegalovirus (CMV), a common virus that hides in most adults, can wake up in critically ill people. Ganciclovir blocks it, and researchers asked whether that calms inflammation.", "who": "Adults with acute lung injury or respiratory failure from severe infection or trauma who carried CMV.", "how": "Participants got ganciclovir or a placebo.", "measured": "blood levels of the inflammation marker IL-6 after two weeks", "_drafted": "2026-12-16"}
+{"nct": "NCT02065245", "skip": "mislinked"}
+{"nct": "NCT00721175", "skip": "mislinked"}
+{"nct": "NCT01653171", "skip": "not_surprising"}
+{"nct": "NCT05894564", "skip": "duplicate_story"}
+{"nct": "NCT05047952", "skip": "not_surprising"}
+{"nct": "NCT00512278", "headline": "An arthritis drug added to hepatitis C treatment", "why": "TNF, an inflammatory signal, may blunt the response to interferon treatment for hepatitis C. Infliximab, used for rheumatoid arthritis and Crohn's disease, blocks TNF.", "who": "Adults with chronic hepatitis C genotype 1 starting their first course of treatment.", "how": "Participants got infliximab or a placebo infusion alongside peginterferon and ribavirin.", "measured": "the percentage of people with no detectable virus after treatment ended", "_drafted": "2026-12-16"}
+{"nct": "NCT02366728", "headline": "A tetanus shot tested to strengthen a brain cancer vaccine", "why": "Priming the injection site with a tetanus booster drew more vaccine cells to the lymph nodes in an earlier study. Researchers tested it before a personalised vaccine for glioblastoma.", "who": "Adults with newly diagnosed glioblastoma after surgery, chemotherapy and radiation.", "how": "Participants got a tetanus (Td) booster or a comparison injection before dendritic cell vaccines; some also got basiliximab.", "measured": "overall survival", "_drafted": "2026-12-16"}
+{"nct": "NCT00442689", "skip": "not_surprising"}
+{"nct": "NCT03447925", "skip": "not_surprising"}
+{"nct": "NCT00050778", "skip": "not_surprising"}
+{"nct": "NCT00548405", "skip": "not_surprising"}
+{"nct": "NCT00964496", "headline": "Thalidomide tested for repeated gut bleeding from abnormal blood vessels", "why": "Thalidomide, notorious for causing birth defects, blocks the growth of new blood vessels. Fragile, abnormal blood vessels in the gut can bleed again and again.", "who": "Adults with repeated gut bleeding from vascular malformations that kept coming back after other treatment.", "how": "Participants took thalidomide or iron for four months.", "measured": "the percentage of people whose bleeding episodes halved after a year", "_drafted": "2026-12-16"}
+{"nct": "NCT02471833", "skip": "not_surprising"}
+{"nct": "NCT02646982", "skip": "not_surprising"}
+{"nct": "NCT01400477", "skip": "duplicate_story"}
+{"nct": "NCT02775903", "skip": "not_surprising"}
+{"nct": "NCT02281084", "skip": "not_surprising"}
+{"nct": "NCT00091832", "skip": "not_surprising"}
+{"nct": "NCT02217475", "skip": "not_surprising"}
+{"nct": "NCT03517540", "skip": "not_surprising"}
+{"nct": "NCT02249871", "skip": "mechanism_only"}
+{"nct": "NCT04830969", "skip": "not_surprising"}
+{"nct": "NCT00254397", "headline": "A prostate cancer hormone shot tested to boost a melanoma vaccine", "why": "Leuprolide shuts down sex hormones, which lets the thymus, where immune T cells mature, regrow in adults. That might give a melanoma vaccine more T cells to work with.", "who": "Adults with melanoma.", "how": "Participants got melanoma peptide vaccines with or without leuprolide shots.", "measured": "the number of people whose T cells responded to the vaccine", "_drafted": "2026-12-16"}

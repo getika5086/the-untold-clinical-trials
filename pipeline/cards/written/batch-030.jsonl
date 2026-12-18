@@ -1,0 +1,250 @@
+{"nct": "NCT00004154", "headline": "A vitamin A relative tested to stop bladder cancer coming back", "why": "Fenretinide is a man-made cousin of vitamin A. Vitamin A compounds push damaged cells to mature or die, so they might keep new tumours from forming.", "who": "Adults who had surgery for bladder cancer.", "how": "Patients took fenretinide capsules or a placebo for a year.", "measured": "how often the cancer came back within a year", "question": "Can fenretinide keep bladder cancer from coming back after surgery?", "_drafted": "2026-12-17"}
+{"nct": "NCT00124059", "skip": "duplicate_story"}
+{"nct": "NCT00027053", "headline": "An antidepressant tested for sleep in early recovery from alcohol", "why": "Poor sleep is common in the first months off alcohol and is a known trigger for relapse. Trazodone is an old antidepressant often used as a sleep aid.", "who": "Adults with alcoholism who had trouble sleeping after leaving detox.", "how": "Patients took trazodone or a placebo at bedtime.", "measured": "percentage of days without alcohol", "question": "Does trazodone for sleep keep people in early alcohol recovery from drinking?", "_drafted": "2026-12-17"}
+{"nct": "NCT00674765", "headline": "An antipsychotic tested to cut heavy drinking", "why": "Quetiapine is used for schizophrenia and bipolar disorder. It calms the brain and aids sleep, which might ease the urge to drink.", "who": "Adults with alcoholism who drank heavily most days.", "how": "Patients took quetiapine or a placebo for 12 weeks.", "measured": "percentage of heavy drinking days", "question": "Can quetiapine cut heavy drinking days in alcohol dependence?", "_drafted": "2026-12-17"}
+{"nct": "NCT02061293", "headline": "Psilocybin, the compound in magic mushrooms, tested for alcohol dependence", "why": "Psychedelics may open a window in which people can change entrenched habits. Small earlier studies of psilocybin in addiction hinted at this.", "who": "Adults with alcohol dependence.", "how": "Patients had psilocybin or an active comparison drug during sessions alongside talking therapy.", "measured": "percentage of heavy drinking days", "question": "Can psilocybin-assisted therapy cut heavy drinking in alcohol dependence?", "_drafted": "2026-12-17"}
+{"nct": "NCT00702364", "headline": "An ADHD drug tested for attention problems after brain injury", "why": "Trouble focusing is one of the most lasting effects of a traumatic brain injury. Atomoxetine, used for ADHD in adults, raises noradrenaline, a brain chemical involved in attention.", "who": "Adults with attention problems after a traumatic brain injury.", "how": "Patients took atomoxetine or a placebo.", "measured": "attention test scores", "question": "Can atomoxetine sharpen attention after a traumatic brain injury?", "_drafted": "2026-12-17"}
+{"nct": "NCT00000145", "skip": "not_surprising"}
+{"nct": "NCT06391411", "skip": "mechanism_only"}
+{"nct": "NCT02593396", "headline": "A stop-smoking pill tested for sexual problems in men on methadone", "why": "Methadone often causes low sex drive and erection problems. Bupropion, used for depression and quitting smoking, raises dopamine and rarely causes sexual side effects.", "who": "Men on methadone with erectile dysfunctions or low sexual desire.", "how": "Men took bupropion or a placebo.", "measured": "overall rating of sexual problems by a clinician", "question": "Can bupropion ease sexual problems caused by methadone?", "_drafted": "2026-12-17"}
+{"nct": "NCT00573248", "headline": "Nicotine patches tested on ADHD symptoms", "why": "Many adults with ADHD smoke, possibly because nicotine acts on the same attention systems that ADHD stimulants target.", "who": "Adults with ADHD, both smokers and nonsmokers.", "how": "Participants wore nicotine or placebo patches for a few days in a crossover design.", "measured": "ADHD symptom ratings", "question": "Does nicotine ease ADHD symptoms in adults?", "_drafted": "2026-12-17"}
+{"nct": "NCT02117934", "skip": "not_surprising"}
+{"nct": "NCT01926860", "skip": "not_surprising"}
+{"nct": "NCT00320099", "skip": "routine_care"}
+{"nct": "NCT03158948", "skip": "not_surprising"}
+{"nct": "NCT04458753", "headline": "Back exercises tested for knee arthritis pain", "why": "The deep core muscles of the spine steady the hips and legs. Weak core control may load the knee badly.", "who": "Adults with knee osteoarthritis.", "how": "Patients did lumbar core stability exercises or a standard knee exercise program.", "measured": "average knee pain", "question": "Can core exercises for the spine ease knee osteoarthritis pain?", "_drafted": "2026-12-17"}
+{"nct": "NCT04164732", "headline": "A heart failure pill tested in thickened heart muscle", "why": "Hypertrophic cardiomyopathy thickens and stiffens the heart muscle and has few drug options. Sacubitril with valsartan relaxes the heart in heart failure.", "who": "Adults with non-obstructive hypertrophic cardiomyopathy.", "how": "Patients took sacubitril-valsartan (LCZ696) or a placebo for 50 weeks.", "measured": "exercise capacity (peak oxygen use)", "question": "Can sacubitril-valsartan boost exercise capacity in hypertrophic cardiomyopathy?", "_drafted": "2026-12-17"}
+{"nct": "NCT00825344", "headline": "An arthritis drug tested before hernia surgery to prevent pain", "why": "Long-lasting pain after groin hernia repair is common. TNF, an inflammation signal, sensitises nerves after injury, and etanercept blocks it.", "who": "Adults having inguinal hernia surgery.", "how": "Patients got an etanercept or placebo injection before surgery.", "measured": "pain scores at 24 hours", "question": "Can etanercept before surgery ease pain after inguinal hernia repair?", "_drafted": "2026-12-17"}
+{"nct": "NCT04351243", "skip": "not_surprising"}
+{"nct": "NCT02807363", "skip": "mechanism_only"}
+{"nct": "NCT00621179", "skip": "sensitive_topic"}
+{"nct": "NCT02961790", "headline": "A bladder pill tested for hot flashes", "why": "Oxybutynin calms an overactive bladder. It also cuts sweating, which led doctors to try it for hot flashes in women who can't take hormones, including after breast cancer.", "who": "Adults with hot flashes, many with breast carcinoma, who could not or did not want to use hormone therapy.", "how": "Participants took low-dose oxybutynin, high-dose oxybutynin or a placebo for about 6 weeks.", "measured": "hot flash scores", "question": "Can oxybutynin ease hot flashes for women who can't use hormone therapy?", "_drafted": "2026-12-17"}
+{"nct": "NCT00734968", "skip": "routine_care"}
+{"nct": "NCT00517556", "skip": "not_surprising"}
+{"nct": "NCT00662831", "headline": "A blood thinner tested to heal diabetic foot ulcers", "why": "Diabetic foot ulcers with poor blood supply heal slowly. Dalteparin, a heparin-type blood thinner, may also aid flow in tiny blood vessels.", "who": "Adults with diabetes and a neuroischaemic diabetic foot ulcer.", "how": "Patients injected dalteparin (Fragmin) or a placebo daily.", "measured": "how many ulcers shrank by at least half", "question": "Can dalteparin heal diabetic foot ulcers?", "_drafted": "2026-12-17"}
+{"nct": "NCT00237042", "headline": "A birth control pill tested for jaw joint pain", "why": "Jaw pain from temporomandibular joint disorders is much more common in women and often rises and falls with the menstrual cycle.", "who": "Women with temporomandibular joint disorders.", "how": "Women got targeted self management with a continuous ethinyl estradiol and levonorgestrel pill, or standard self management.", "measured": "facial pain intensity", "question": "Does a continuous birth control pill ease jaw pain linked to the menstrual cycle?", "_drafted": "2026-12-17"}
+{"nct": "NCT02426086", "skip": "not_surprising"}
+{"nct": "NCT01380093", "skip": "not_surprising"}
+{"nct": "NCT01101035", "skip": "not_surprising"}
+{"nct": "NCT02500641", "skip": "not_surprising"}
+{"nct": "NCT01560780", "skip": "routine_care"}
+{"nct": "NCT02165111", "headline": "Botox tested for cold, painful fingers in scleroderma", "why": "In Raynaud's syndrome, blood vessels in the fingers clamp shut in the cold. Botulinum toxin may relax the vessel walls and block the nerve signals that tighten them.", "who": "Adults with scleroderma and Raynaud's syndrome.", "how": "One hand got onabotulinumtoxin A injections and the other a placebo.", "measured": "change in blood flow to the fingers", "question": "Can Botox restore blood flow in scleroderma-related Raynaud's?", "_drafted": "2026-12-17"}
+{"nct": "NCT02269280", "skip": "not_surprising"}
+{"nct": "NCT01720225", "skip": "not_surprising"}
+{"nct": "NCT02103478", "skip": "not_surprising"}
+{"nct": "NCT01566695", "skip": "not_surprising"}
+{"nct": "NCT00746122", "skip": "routine_care"}
+{"nct": "NCT02728843", "headline": "An iron-removing drug tested to slow early Parkinson's", "why": "Iron builds up in the brain area damaged by Parkinson's disease. Deferiprone, used for iron overload, crosses into the brain and pulls iron out.", "who": "Adults with early Parkinson's disease.", "how": "Patients took one of four doses of deferiprone or a placebo for nine months.", "measured": "movement scores", "question": "Can deferiprone slow early Parkinson's disease?", "_drafted": "2026-12-17"}
+{"nct": "NCT04023227", "skip": "not_surprising"}
+{"nct": "NCT00428584", "skip": "not_surprising"}
+{"nct": "NCT03032965", "skip": "routine_care"}
+{"nct": "NCT01976832", "headline": "Music with movement tested for anxiety in early dementia", "why": "Anxiety and restlessness are common in early dementia and wear on family carers too. Moving to familiar music engages memory, mood and the body together.", "who": "People with early dementia and their family carers.", "how": "Pairs did a music with movement program or an active comparison activity.", "measured": "anxiety in dementia ratings", "question": "Can music with movement ease anxiety in early dementia?", "_drafted": "2026-12-17"}
+{"nct": "NCT01679119", "skip": "not_surprising"}
+{"nct": "NCT00003611", "headline": "A psoriasis drug tested to prevent skin cancer in organ transplant patients", "why": "Drugs that stop organ rejection make skin cancer far more common. Acitretin, a vitamin A relative used for psoriasis, slows the overgrowth of skin cells.", "who": "Organ transplant recipients who had already had non-melanomatous skin cancer.", "how": "Patients took acitretin or a placebo.", "measured": "number of new skin cancers", "question": "Can acitretin prevent new skin cancers in transplant recipients?", "_drafted": "2026-12-17"}
+{"nct": "NCT01395277", "headline": "Cocoa flavanols tested on blood vessels in older adults", "why": "Flavanols are plant compounds found in cocoa, dark chocolate, tea and fruit. Diets rich in them are linked to fewer heart problems, possibly because they relax blood vessels.", "who": "Healthy older and younger adults (aging).", "how": "Participants drank a high flavanol or low flavanol cocoa drink on separate days.", "measured": "blood flow in the skin when warmed", "question": "Do cocoa flavanols help blood vessels widen in older adults?", "_drafted": "2026-12-17"}
+{"nct": "NCT02397837", "headline": "A Parkinson's drug tested for thinking problems in bipolar disorder", "why": "Memory and focus problems often linger in bipolar disorder even when mood is stable. Pramipexole, used for Parkinson's, boosts dopamine in brain areas used for thinking.", "who": "Adults with bipolar disorder whose mood was stable.", "how": "Patients took pramipexole or a placebo for 12 weeks.", "measured": "scores on a battery of thinking tests", "question": "Can pramipexole sharpen thinking in bipolar disorder?", "_drafted": "2026-12-17"}
+{"nct": "NCT03677596", "skip": "not_surprising"}
+{"nct": "NCT03416179", "skip": "not_surprising"}
+{"nct": "NCT01564784", "skip": "not_surprising"}
+{"nct": "NCT01110824", "headline": "Two heart pills tested to protect the heart during intensive blood cancer chemo", "why": "Some chemotherapy drugs weaken the heart muscle. Enalapril and carvedilol are standard heart failure pills given here before any damage shows.", "who": "Adults starting intensive chemotherapy for acute myeloid leukemia, lymphoblastic leukemia or multiple myeloma.", "how": "Patients took enalapril and carvedilol or had no extra treatment.", "measured": "change in the heart's pumping strength", "question": "Can enalapril and carvedilol protect the heart during chemotherapy?", "_drafted": "2026-12-17"}
+{"nct": "NCT04138953", "skip": "mechanism_only"}
+{"nct": "NCT03677141", "skip": "not_surprising"}
+{"nct": "NCT00610363", "skip": "not_surprising"}
+{"nct": "NCT00798369", "skip": "not_surprising"}
+{"nct": "NCT00856206", "skip": "not_surprising"}
+{"nct": "NCT00958438", "skip": "not_surprising"}
+{"nct": "NCT02217345", "headline": "Growth hormone tested to clear fat from the liver", "why": "People with belly fat tend to make less growth hormone. Growth hormone pushes the body to burn fat, so topping it up might shrink fat stored in the liver.", "who": "Adults with nonalcoholic fatty liver disease (NAFLD).", "how": "Patients took growth hormone or a placebo for 6 months.", "measured": "change in liver fat on scans", "question": "Can growth hormone shrink liver fat in fatty liver disease?", "_drafted": "2026-12-17"}
+{"nct": "NCT01860976", "skip": "not_surprising"}
+{"nct": "NCT02831673", "skip": "not_surprising"}
+{"nct": "NCT01449929", "skip": "not_surprising"}
+{"nct": "NCT01803074", "skip": "not_surprising"}
+{"nct": "NCT00549198", "skip": "not_surprising"}
+{"nct": "NCT03864068", "headline": "A sugar-like supplement tested for hormone imbalance in polycystic ovary syndrome", "why": "Inositol is a natural compound the body uses to respond to insulin. Insulin resistance drives the excess male hormones seen in polycystic ovary syndrome.", "who": "Women with polycystic ovary syndrome and insulin resistance.", "how": "Women took inositol powder at one of three doses or a placebo for 3 months.", "measured": "total testosterone", "question": "Can inositol rebalance hormones in polycystic ovary syndrome?", "_drafted": "2026-12-17"}
+{"nct": "NCT00059215", "skip": "not_surprising"}
+{"nct": "NCT02986178", "headline": "A modified polio virus tested against brain tumours", "why": "Lerapolturev is a polio virus engineered so it can't harm nerves but still infects tumour cells. It may also wake up the immune system against the tumour.", "who": "Adults with recurrent malignant glioma.", "how": "Patients got lerapolturev infused into the tumour, alone or followed by lomustine chemotherapy.", "measured": "how many tumours shrank on scans", "question": "Can a modified polio virus shrink recurrent malignant gliomas?", "_drafted": "2026-12-17"}
+{"nct": "NCT00130442", "skip": "not_surprising"}
+{"nct": "NCT01143402", "skip": "not_surprising"}
+{"nct": "NCT01974752", "skip": "not_surprising"}
+{"nct": "NCT05061992", "headline": "A laxative tested for quality of life in cirrhosis", "why": "In cirrhosis, toxins from the gut can reach the brain and cause subtle fogginess before obvious confusion appears. Lactulose, a laxative, flushes out those toxins.", "who": "Adults with cirrhosis without diagnosed brain problems.", "how": "Patients took lactulose or no treatment for 28 days.", "measured": "quality of life scores", "question": "Can lactulose lift quality of life in cirrhosis before confusion sets in?", "_drafted": "2026-12-17"}
+{"nct": "NCT03496545", "headline": "A Parkinson's drug tested to bring down fever after brain injury", "why": "Fever is common after a stroke or brain bleed and can harm the brain. Bromocriptine acts on the brain's temperature control centre.", "who": "Critically ill adults with fever after a subarachnoid hemorrhage, subdural hematoma, traumatic brain injury or ischemic stroke.", "how": "Patients got bromocriptine or standard fever care.", "measured": "total fever burden over 48 hours", "question": "Can bromocriptine bring down fever after acute brain injury?", "_drafted": "2026-12-17"}
+{"nct": "NCT02544113", "skip": "routine_care"}
+{"nct": "NCT01330030", "headline": "A Parkinson's patch tested to help people quit smoking", "why": "Smoke contains chemicals that block MAO-B, an enzyme that breaks down dopamine. Selegiline, a Parkinson's drug, blocks the same enzyme and may ease withdrawal.", "who": "Adults with tobacco use disorder.", "how": "Participants wore selegiline or placebo skin patches for 8 weeks.", "measured": "smoking abstinence confirmed by breath test", "question": "Can a selegiline patch help people stop smoking?", "_drafted": "2026-12-17"}
+{"nct": "NCT01147523", "headline": "A blood pressure pill tested with vitamin E for fatty liver", "why": "Spironolactone blocks aldosterone, a hormone that drives scarring and fat build-up in the liver. Vitamin E is already used for fatty liver.", "who": "Adults with fatty liver and steatohepatitis.", "how": "Patients took spironolactone with vitamin E, or vitamin E alone, for 52 weeks.", "measured": "fat-tissue hormone levels in the blood", "question": "Does adding spironolactone to vitamin E change fatty liver disease?", "_drafted": "2026-12-17"}
+{"nct": "NCT03133312", "skip": "sensitive_topic"}
+{"nct": "NCT06210594", "skip": "not_surprising"}
+{"nct": "NCT02129075", "skip": "not_surprising"}
+{"nct": "NCT00079963", "skip": "not_surprising"}
+{"nct": "NCT00133705", "skip": "sensitive_topic"}
+{"nct": "NCT00804856", "skip": "not_surprising"}
+{"nct": "NCT00260832", "skip": "not_surprising"}
+{"nct": "NCT00398983", "skip": "not_surprising"}
+{"nct": "NCT01191801", "skip": "not_surprising"}
+{"nct": "NCT04784897", "skip": "not_surprising"}
+{"nct": "NCT02679573", "skip": "not_surprising"}
+{"nct": "NCT02618720", "skip": "routine_care"}
+{"nct": "NCT00950989", "skip": "not_surprising"}
+{"nct": "NCT03743818", "headline": "Dry needling of the thigh muscle tested for kneecap arthritis", "why": "Tight knots in the thigh muscle can pull on the kneecap. Dry needling pushes a thin needle into those knots to release them, with no drug involved.", "who": "Adults with osteoarthritis behind the kneecap.", "how": "Patients had dry needling, hyaluronic acid injections, or both.", "measured": "pain scores after 1 month", "question": "Can dry needling ease kneecap osteoarthritis pain as much as hyaluronic acid?", "_drafted": "2026-12-17"}
+{"nct": "NCT05229276", "skip": "routine_care"}
+{"nct": "NCT02432703", "skip": "not_surprising"}
+{"nct": "NCT03028350", "skip": "not_surprising"}
+{"nct": "NCT03401229", "skip": "not_surprising"}
+{"nct": "NCT01456494", "skip": "not_surprising"}
+{"nct": "NCT01426581", "skip": "not_surprising"}
+{"nct": "NCT04511520", "skip": "not_surprising"}
+{"nct": "NCT01230814", "skip": "sensitive_topic"}
+{"nct": "NCT00700999", "skip": "mechanism_only"}
+{"nct": "NCT01681849", "skip": "mechanism_only"}
+{"nct": "NCT00292370", "headline": "An antipsychotic added to an antidepressant tested for stubborn combat PTSD", "why": "Many veterans with PTSD still have nightmares and flashbacks on standard antidepressants. Quetiapine, an antipsychotic, calms arousal and aids sleep.", "who": "Adults with combat-related post-traumatic stress disorder still unwell after paroxetine.", "how": "Patients kept taking paroxetine and added quetiapine or a placebo.", "measured": "PTSD symptom scores", "question": "Does adding quetiapine to paroxetine ease treatment-resistant PTSD?", "_drafted": "2026-12-17"}
+{"nct": "NCT01178671", "skip": "not_surprising"}
+{"nct": "NCT00466661", "skip": "not_surprising"}
+{"nct": "NCT03181282", "skip": "not_surprising"}
+{"nct": "NCT02947347", "skip": "not_surprising"}
+{"nct": "NCT01776840", "skip": "not_surprising"}
+{"nct": "NCT01974440", "skip": "not_surprising"}
+{"nct": "NCT03265288", "headline": "A cancer-drug relative tested for cystic fibrosis lungs", "why": "People with cystic fibrosis have an imbalance of fats that keeps inflammation burning in the lungs. LAU-7b is a form of fenretinide, a vitamin A relative first studied in cancer, that corrects that imbalance.", "who": "Adults with cystic fibrosis.", "how": "Patients took LAU-7b or a placebo for 24 weeks.", "measured": "change in lung function", "question": "Can LAU-7b protect lung function in cystic fibrosis?", "_drafted": "2026-12-17"}
+{"nct": "NCT01872689", "skip": "not_surprising"}
+{"nct": "NCT02579603", "skip": "not_surprising"}
+{"nct": "NCT03099187", "skip": "not_surprising"}
+{"nct": "NCT02548910", "headline": "Taking blood out before liver surgery tested to cut bleeding", "why": "It sounds backwards, but removing some blood just before surgery drops pressure in the liver's veins, so less leaks out when the liver is cut. The blood is given back afterwards.", "who": "Adults having major liver resection (hepatectomy) for liver neoplasms.", "how": "Patients had phlebotomy before the operation or no phlebotomy.", "measured": "blood loss during surgery", "question": "Does removing blood before liver surgery cut bleeding during the operation?", "_drafted": "2026-12-17"}
+{"nct": "NCT05612646", "headline": "Acupressure tested for constipation in hospital neurology wards", "why": "Constipation is common in people in hospital after strokes and other nerve conditions, from lying still and from medicines. Acupressure presses on specific points with the fingers.", "who": "Adults in hospital neurology wards with constipation.", "how": "Patients had acupressure or a comparison treatment for a week.", "measured": "constipation scores", "question": "Can acupressure ease constipation in neurology patients?", "_drafted": "2026-12-17"}
+{"nct": "NCT01799213", "headline": "Stopping a daily painkiller tested in knee arthritis", "why": "Many people take anti-inflammatory painkillers for knee osteoarthritis for years, which carries stomach, kidney and heart risks. It is unclear how many still need them.", "who": "Veterans with knee osteoarthritis already taking these painkillers.", "how": "Patients either kept taking meloxicam or were switched to a placebo without knowing.", "measured": "knee pain after 4 weeks", "question": "Do people with knee osteoarthritis still need their daily meloxicam?", "_drafted": "2026-12-17"}
+{"nct": "NCT01307423", "skip": "not_surprising"}
+{"nct": "NCT00242489", "skip": "not_surprising"}
+{"nct": "NCT00613106", "skip": "not_surprising"}
+{"nct": "NCT01725828", "skip": "routine_care"}
+{"nct": "NCT00595231", "headline": "An epilepsy drug tested for generalised anxiety", "why": "Rufinamide, used for a rare childhood epilepsy, calms overactive nerve cells. Some other epilepsy drugs already ease anxiety.", "who": "Adults with generalized anxiety disorder.", "how": "Patients took rufinamide (SYN111) or a placebo for 8 weeks.", "measured": "anxiety scores", "question": "Can rufinamide ease generalised anxiety disorder?", "_drafted": "2026-12-17"}
+{"nct": "NCT03337113", "headline": "Memory training plus magnetic brain stimulation tested to help smokers resist a cigarette", "why": "Working memory lets people hold their goals in mind against cravings. Magnetic stimulation of the front of the brain may strengthen that control.", "who": "Adults with tobacco use disorder.", "how": "Smokers did working memory training, repetitive transcranial magnetic stimulation, both, or sham stimulation.", "measured": "how long smokers held out before lighting up in a lab test", "question": "Can memory training and brain stimulation make it easier for smokers to resist a cigarette?", "_drafted": "2026-12-17"}
+{"nct": "NCT03187223", "skip": "not_surprising"}
+{"nct": "NCT05920967", "skip": "routine_care"}
+{"nct": "NCT00707746", "skip": "not_surprising"}
+{"nct": "NCT00496730", "skip": "not_surprising"}
+{"nct": "NCT01802775", "skip": "not_surprising"}
+{"nct": "NCT01188681", "skip": "not_surprising"}
+{"nct": "NCT01056510", "skip": "not_surprising"}
+{"nct": "NCT02264574", "skip": "not_surprising"}
+{"nct": "NCT02876965", "headline": "Stretching tested for sleep in fibromyalgia", "why": "Poor, unrefreshing sleep is one of the worst parts of fibromyalgia. Gentle stretching may relax tense muscles and calm the body before bed.", "who": "Adults with fibromyalgia and poor sleep.", "how": "Patients did a muscle stretching program or a comparison exercise program.", "measured": "sleep quality scores", "question": "Can stretching deepen sleep in fibromyalgia?", "_drafted": "2026-12-17"}
+{"nct": "NCT01308801", "headline": "Magnetic brain stimulation tested with exercise for fibromyalgia pain", "why": "In fibromyalgia the brain seems to turn up pain signals. Repetitive transcranial magnetic stimulation targets the motor cortex, which may dial pain back down.", "who": "Adults with fibromyalgia.", "how": "Patients did a 14-week rehabilitation exercise program with active or placebo rTMS.", "measured": "daily pain scores", "question": "Does adding rTMS to exercise ease fibromyalgia pain?", "_drafted": "2026-12-17"}
+{"nct": "NCT01225055", "headline": "An osteoporosis drug and vibration tested for bone loss after spinal cord injury", "why": "After a spinal cord injury, leg bones thin fast because they no longer carry weight. Teriparatide builds bone, and standing on a vibrating platform mimics the load of walking.", "who": "Adults with chronic spinal cord injury and bone loss or osteoporosis.", "how": "Patients got teriparatide, vibration, both, or neither for 12 months.", "measured": "hip bone density", "question": "Can teriparatide and vibration rebuild bone after spinal cord injury?", "_drafted": "2026-12-17"}
+{"nct": "NCT00071812", "skip": "not_surprising"}
+{"nct": "NCT00855816", "headline": "Breathing training tested for the always-on-edge feeling of PTSD", "why": "Hyperarousal in PTSD means being jumpy, irritable and unable to sleep. Slow breathing training aims to calm the body's stress response directly.", "who": "Adults with post-traumatic stress disorder.", "how": "Patients did 8 weeks of breathing training or no extra treatment.", "measured": "hyperarousal symptom scores", "question": "Can breathing training calm hyperarousal in PTSD?", "_drafted": "2026-12-17"}
+{"nct": "NCT01044758", "headline": "An epilepsy drug tested to calm an overactive memory centre in early memory loss", "why": "In mild cognitive impairment, part of the hippocampus becomes overactive, which may damage memory. Levetiracetam, an epilepsy drug, quiets overactive nerve cells.", "who": "Adults with amnestic mild cognitive impairment.", "how": "Patients took one of three doses of levetiracetam or a placebo for 2 weeks.", "measured": "activity in the hippocampus on brain scans", "question": "Can levetiracetam calm hippocampal overactivity in mild cognitive impairment?", "_drafted": "2026-12-17"}
+{"nct": "NCT00567060", "headline": "A smart drug tested for a year in mild memory problems", "why": "Piracetam is sold in some countries as a brain booster and is popular as a nootropic, but strong evidence is thin.", "who": "Adults with memory disorders (mild cognitive impairment).", "how": "Patients took piracetam or a placebo for 12 months.", "measured": "scores on a battery of thinking tests", "question": "Does piracetam slow decline in mild cognitive impairment?", "_drafted": "2026-12-17"}
+{"nct": "NCT01576874", "headline": "Oxytocin nasal spray tested on cigarette cravings under stress", "why": "Stress is a major trigger for smoking relapse. Oxytocin, a bonding hormone, calms the stress response and its effect may vary between women and men.", "who": "Adults with nicotine dependence.", "how": "Smokers took one dose of oxytocin or placebo nasal spray before a stressful public speaking task.", "measured": "craving after the stress task", "question": "Can oxytocin curb stress-driven cravings in smokers?", "_drafted": "2026-12-17"}
+{"nct": "NCT02384200", "skip": "routine_care"}
+{"nct": "NCT00877006", "skip": "not_surprising"}
+{"nct": "NCT00210353", "skip": "not_surprising"}
+{"nct": "NCT04600323", "headline": "Baking soda tablets tested for thinking skills in kidney disease", "why": "Failing kidneys let acid build up in the blood (metabolic acidosis), and acid may harm the brain. Sodium bicarbonate, baking soda, neutralises it.", "who": "Midlife and older adults with chronic kidney disease and metabolic acidosis.", "how": "Participants took sodium bicarbonate tablets or a placebo for 12 months.", "measured": "change in thinking test scores", "question": "Can sodium bicarbonate protect thinking skills in chronic kidney disease?", "_drafted": "2026-12-17"}
+{"nct": "NCT04941131", "headline": "Mouthwash tested to cut coronavirus levels in the mouth", "why": "The coronavirus multiplies in the mouth and throat. Chlorhexidine and povidone iodine mouthwashes kill many germs on contact.", "who": "Adults with COVID-19.", "how": "Patients rinsed with chlorhexidine or povidone iodine mouthwash, or used no mouthwash.", "measured": "viral genes in saliva", "question": "Can mouthwash cut the amount of virus in the mouth in COVID-19?", "_drafted": "2026-12-17"}
+{"nct": "NCT04659928", "skip": "routine_care"}
+{"nct": "NCT02576639", "skip": "not_surprising"}
+{"nct": "NCT02261961", "skip": "not_surprising"}
+{"nct": "NCT02613572", "headline": "An antioxidant supplement tested for advanced dry macular degeneration", "why": "Geographic atrophy is the late stage of dry age-related macular degeneration, with no good treatment. Alpha lipoic acid is an antioxidant that also binds iron, which builds up in the damaged retina.", "who": "Older adults with geographic atrophy from age-related macular degeneration.", "how": "Patients took alpha lipoic acid or a placebo.", "measured": "side effects", "question": "Is alpha lipoic acid well tolerated in geographic atrophy?", "_drafted": "2026-12-17"}
+{"nct": "NCT00637572", "skip": "not_surprising"}
+{"nct": "NCT00775463", "skip": "not_surprising"}
+{"nct": "NCT00077584", "skip": "not_surprising"}
+{"nct": "NCT02290613", "skip": "not_surprising"}
+{"nct": "NCT07384832", "skip": "not_surprising"}
+{"nct": "NCT01878526", "skip": "routine_care"}
+{"nct": "NCT00604214", "skip": "not_surprising"}
+{"nct": "NCT01663623", "skip": "not_surprising"}
+{"nct": "NCT04053634", "skip": "not_surprising"}
+{"nct": "NCT02869438", "skip": "not_surprising"}
+{"nct": "NCT01917331", "skip": "not_surprising"}
+{"nct": "NCT01894230", "headline": "A gene test tested to get people back on statins", "why": "Many people stop statins because of muscle aches. A common gene variant, SLCO1B1, raises the risk of those aches, and knowing your result might change how you feel about the pills.", "who": "Adults with hypercholesterolemia who had stopped statins.", "how": "Patients got SLCO1B1 genetic testing with their results, or usual care.", "measured": "how well people kept taking their statins", "question": "Does a genetic test result help people stick with statins?", "_drafted": "2026-12-17"}
+{"nct": "NCT00362180", "skip": "not_surprising"}
+{"nct": "NCT01508169", "headline": "Custom shoe insoles tested for balance in older women with osteoporosis", "why": "In osteoporosis a fall can break a hip. Custom foot orthoses support the arch and may sharpen feedback from the feet for balance.", "who": "Older women with osteoporosis.", "how": "Women wore custom foot orthoses or had no insoles for 4 weeks.", "measured": "balance scores", "question": "Can custom insoles steady balance in women with osteoporosis?", "_drafted": "2026-12-17"}
+{"nct": "NCT04454632", "headline": "A mirror tested for frozen shoulder pain", "why": "Mirror therapy shows people the reflection of their good arm moving, which tricks the brain into seeing the painful arm move freely. It is used for phantom limb pain.", "who": "Adults with frozen shoulder and pain.", "how": "Patients did mirror therapy, visual feedback training or no extra treatment.", "measured": "pain scores", "question": "Can mirror therapy ease frozen shoulder pain?", "_drafted": "2026-12-17"}
+{"nct": "NCT06520254", "skip": "not_surprising"}
+{"nct": "NCT00464737", "headline": "A Parkinson's patch tested for fibromyalgia pain", "why": "Rotigotine, a skin patch for Parkinson's disease and restless legs, boosts dopamine. Dopamine is involved in the brain's own pain control.", "who": "Adults with fibromyalgia syndrome.", "how": "Patients wore rotigotine or placebo patches for 12 weeks.", "measured": "average daily pain", "question": "Can a rotigotine patch ease fibromyalgia pain?", "_drafted": "2026-12-17"}
+{"nct": "NCT00903370", "skip": "routine_care"}
+{"nct": "NCT03310021", "skip": "not_surprising"}
+{"nct": "NCT02832115", "skip": "routine_care"}
+{"nct": "NCT01824875", "skip": "not_surprising"}
+{"nct": "NCT02981342", "skip": "not_surprising"}
+{"nct": "NCT00627406", "skip": "sensitive_topic"}
+{"nct": "NCT02710981", "skip": "sensitive_topic"}
+{"nct": "NCT02486653", "headline": "A prostate pill tested to prevent bladder problems after pelvic surgery", "why": "After some pelvic operations, the bladder can't empty properly and a catheter is needed. Tamsulosin relaxes the muscle at the bladder outlet and is usually given to men with enlarged prostates.", "who": "Women having pelvic surgery, at risk of urinary retention.", "how": "Patients took tamsulosin or a placebo around the time of surgery.", "measured": "how many needed a catheter afterwards", "question": "Can tamsulosin prevent urinary retention after pelvic surgery?", "_drafted": "2026-12-17"}
+{"nct": "NCT00367133", "skip": "not_surprising"}
+{"nct": "NCT00318942", "skip": "routine_care"}
+{"nct": "NCT03928847", "headline": "A green tea compound tested on lung scarring", "why": "Epigallocatechin gallate (EGCG) is the main antioxidant in green tea. In the lab it blocks enzymes that scar lung tissue.", "who": "Adults with idiopathic pulmonary fibrosis having a lung biopsy.", "how": "Patients took EGCG capsules for two weeks before their biopsy, compared with untreated patients.", "measured": "EGCG levels in the blood and markers of scarring in lung tissue", "question": "Does EGCG from green tea reach the lungs and block scarring signals?", "_drafted": "2026-12-17"}
+{"nct": "NCT02469298", "skip": "not_surprising"}
+{"nct": "NCT01447433", "headline": "Calcium and vitamin D tested for weight loss in people who get little calcium", "why": "Some studies linked low calcium intake to weight gain, possibly because calcium affects how fat cells store fat.", "who": "Adults with obesity or overweight who ate very little calcium.", "how": "Participants took calcium carbonate with vitamin D or a placebo for 12 weeks while dieting.", "measured": "change in body weight", "question": "Does calcium with vitamin D aid weight loss in people who get little calcium?", "_drafted": "2026-12-17"}
+{"nct": "NCT02041104", "headline": "Bread enriched with oat fibre tested for cholesterol and gut bacteria", "why": "Beta-glucans, the soluble fibre in oats and barley, feed gut bacteria and bind cholesterol in the gut. Adding them to everyday bread is an easy way to eat more.", "who": "Adults with metabolic syndrome.", "how": "Participants ate bread with added beta-glucans or regular bread every day.", "measured": "total cholesterol", "question": "Can bread with added beta-glucans bring down cholesterol in metabolic syndrome?", "_drafted": "2026-12-17"}
+{"nct": "NCT00753675", "skip": "not_surprising"}
+{"nct": "NCT01738737", "headline": "Low-level laser therapy tested with stretching for knee arthritis", "why": "Low-level laser therapy shines weak laser light on tissue, which may calm inflammation and pain without heating it.", "who": "Adults with knee osteoarthritis.", "how": "Patients had active laser therapy, stretching exercises, both, or no treatment.", "measured": "pain scores", "question": "Can low-level laser therapy and stretching ease knee osteoarthritis pain?", "_drafted": "2026-12-17"}
+{"nct": "NCT00632229", "headline": "An antipsychotic tested for OCD that resists standard treatment", "why": "Many people with obsessive-compulsive disorder still have symptoms on standard antidepressants. Some antipsychotics, like paliperidone, act on dopamine in brain circuits linked to OCD.", "who": "Adults with obsessive-compulsive disorder still unwell after serotonin antidepressants.", "how": "Patients added paliperidone or a placebo to their antidepressant for 8 weeks.", "measured": "OCD symptom scores", "question": "Does adding paliperidone ease treatment-resistant obsessive-compulsive disorder?", "_drafted": "2026-12-17"}
+{"nct": "NCT02344290", "skip": "not_surprising"}
+{"nct": "NCT00450658", "skip": "not_surprising"}
+{"nct": "NCT01666197", "skip": "not_surprising"}
+{"nct": "NCT02324270", "skip": "not_surprising"}
+{"nct": "NCT03471871", "skip": "not_surprising"}
+{"nct": "NCT02367040", "skip": "not_surprising"}
+{"nct": "NCT03055000", "headline": "A vaccine against mosquito saliva rather than any one germ", "why": "Mosquitoes spread malaria, dengue, Zika and more. Instead of targeting each germ, this vaccine trains the immune system against proteins in mosquito saliva itself.", "who": "Healthy adults, aimed at future protection from mosquito-borne disease.", "how": "Volunteers got the AGS-v vaccine with or without an adjuvant, or a placebo.", "measured": "serious side effects", "question": "Is a vaccine against mosquito saliva well tolerated?", "_drafted": "2026-12-17"}
+{"nct": "NCT00202644", "skip": "not_surprising"}
+{"nct": "NCT04075994", "skip": "not_surprising"}
+{"nct": "NCT02631538", "skip": "not_surprising"}
+{"nct": "NCT02342678", "headline": "Yoga tested for bladder leaks in older women", "why": "Urinary incontinence is common in older women and pelvic floor exercises are the usual advice. Yoga exercises the pelvic floor and may also ease the stress that triggers urgency.", "who": "Older women with urinary incontinence.", "how": "Women did yoga therapy or a physical conditioning program for 3 months.", "measured": "how often they leaked", "question": "Can yoga cut bladder leaks in older women?", "_drafted": "2026-12-17"}
+{"nct": "NCT00236821", "skip": "not_surprising"}
+{"nct": "NCT01230957", "skip": "not_surprising"}
+{"nct": "NCT02854631", "skip": "not_surprising"}
+{"nct": "NCT06718023", "skip": "not_surprising"}
+{"nct": "NCT02929979", "headline": "Brain training tested for memory problems in people with drinking problems and PTSD", "why": "Heavy drinking and PTSD both damage memory and focus, which makes therapy harder to use. Computer brain-training exercises target those skills directly.", "who": "Veterans with alcohol use disorder, PTSD and cognitive dysfunction.", "how": "Participants did cognitive training exercises or placebo computer games for 6 weeks.", "measured": "verbal memory test scores", "question": "Can cognitive training restore memory in people with alcohol use disorder and PTSD?", "_drafted": "2026-12-17"}
+{"nct": "NCT00446147", "headline": "Vitamin B6 tested to prevent painful hands and feet from a chemo pill", "why": "Capecitabine, a chemotherapy pill, often makes the palms and soles red, peeling and painful (hand-foot syndrome). Pyridoxine (vitamin B6) was thought to protect the skin.", "who": "Adults taking capecitabine for cancer.", "how": "Patients took pyridoxine or a placebo alongside capecitabine.", "measured": "how much capecitabine they took before hand-foot syndrome set in", "question": "Can pyridoxine delay hand-foot syndrome from capecitabine?", "_drafted": "2026-12-17"}
+{"nct": "NCT03346057", "skip": "not_surprising"}
+{"nct": "NCT02498418", "skip": "not_surprising"}
+{"nct": "NCT01198145", "headline": "A bowel disease drug tested to prevent diarrhoea from pelvic radiation", "why": "Radiation for pelvic cancers often inflames the bowel and causes diarrhoea. Sulfasalazine is used for ulcerative colitis and calms bowel inflammation.", "who": "Adults having pelvic radiation therapy for cancer.", "how": "Patients took sulfasalazine or a placebo during radiation.", "measured": "worst diarrhoea during and after radiation", "question": "Can sulfasalazine prevent diarrhoea from pelvic radiation?", "_drafted": "2026-12-17"}
+{"nct": "NCT00724126", "headline": "An antibiotic tested for irritable bowel syndrome", "why": "Some people with irritable bowel syndrome may have too many bacteria in the small intestine. Rifaximin is an antibiotic that stays in the gut.", "who": "Adults with non-constipation irritable bowel syndrome.", "how": "Patients took rifaximin or a placebo for 2 weeks.", "measured": "how many had adequate relief of IBS symptoms", "question": "Can a short course of rifaximin relieve irritable bowel syndrome?", "_drafted": "2026-12-17"}
+{"nct": "NCT02122471", "skip": "not_surprising"}
+{"nct": "NCT03141931", "skip": "not_surprising"}
+{"nct": "NCT00086281", "headline": "A narcolepsy drug tested on breathing in sleep apnea", "why": "Sodium oxybate (Xyrem) is a powerful sedative for narcolepsy. Doctors worried it might stop breathing in sleep apnea; this trial checked its effect on breathing pauses.", "who": "Adults with obstructive sleep apnea syndrome.", "how": "Patients took Xyrem, Xyrem with modafinil, zolpidem, or a placebo for one night.", "measured": "breathing pauses per hour of sleep", "question": "What does sodium oxybate do to breathing in obstructive sleep apnea?", "_drafted": "2026-12-17"}
+{"nct": "NCT00940602", "skip": "not_surprising"}
+{"nct": "NCT02137772", "skip": "not_surprising"}
+{"nct": "NCT00002597", "skip": "not_surprising"}
+{"nct": "NCT01413178", "skip": "not_surprising"}
+{"nct": "NCT02197221", "skip": "not_surprising"}
+{"nct": "NCT00611130", "headline": "An epilepsy drug tested for cocaine addiction", "why": "Cocaine floods the brain's reward system with dopamine. Vigabatrin, an epilepsy drug, raises GABA, a calming chemical that damps that dopamine surge.", "who": "Adults with cocaine dependence.", "how": "Patients took vigabatrin or a placebo for 9 weeks.", "measured": "how many stayed off cocaine in the last 2 weeks", "question": "Can vigabatrin help people stop using cocaine?", "_drafted": "2026-12-17"}
+{"nct": "NCT01778985", "skip": "routine_care"}
+{"nct": "NCT05231954", "headline": "A computer flag in health records tested to spot dementia sooner", "why": "Dementia often goes undiagnosed for years. A passive digital marker scans routine health records for subtle warning signs, with no extra tests for the patient.", "who": "Older adults visiting primary care clinics, screened for Alzheimer disease and related dementias.", "how": "Clinics used the passive digital marker, the marker plus a short questionnaire, or usual care.", "measured": "new dementia diagnoses within 12 months", "question": "Does a passive digital marker lead to more dementia diagnoses in primary care?", "_drafted": "2026-12-17"}
+{"nct": "NCT02746991", "skip": "not_surprising"}
+{"nct": "NCT02406209", "skip": "not_surprising"}
+{"nct": "NCT00013585", "headline": "A Parkinson's patch tested for thinking problems in HIV", "why": "HIV can damage the brain and cause memory and thinking problems. Selegiline, used for Parkinson's and depression, may protect nerve cells.", "who": "Adults with HIV infections and cognition disorders.", "how": "Patients wore selegiline or placebo patches for 24 weeks.", "measured": "change in thinking test scores", "question": "Can a selegiline patch protect thinking skills in HIV?", "_drafted": "2026-12-17"}
+{"nct": "NCT03734016", "skip": "not_surprising"}
+{"nct": "NCT02442791", "headline": "A diabetes drug tested to protect the brain after cardiac arrest", "why": "After the heart is restarted, the brain often suffers lasting damage from the time without blood. Exenatide, a diabetes drug, protected brain cells in animal studies.", "who": "Adults in a coma after cardiac arrest.", "how": "Patients got exenatide (Byetta) or a placebo infusion within hours of their heart restarting.", "measured": "whether the drug could be started in time", "question": "Can exenatide be given fast enough to protect the brain after cardiac arrest?", "_drafted": "2026-12-17"}
+{"nct": "NCT00200343", "headline": "A gallstone drug tested in chronic hepatitis C", "why": "Ursodeoxycholic acid is a bile acid used to dissolve gallstones and protect liver cells. In hepatitis C it might calm liver damage even without clearing the virus.", "who": "Adults with chronic hepatitis C.", "how": "Patients took one of three doses of ursodeoxycholic acid.", "measured": "liver enzyme levels", "question": "Can ursodeoxycholic acid calm liver damage in chronic hepatitis C?", "_drafted": "2026-12-17"}
+{"nct": "NCT04788641", "skip": "not_surprising"}
+{"nct": "NCT02848781", "skip": "routine_care"}
+{"nct": "NCT00772447", "skip": "not_surprising"}
+{"nct": "NCT03004469", "skip": "not_surprising"}
+{"nct": "NCT03332017", "skip": "not_surprising"}
+{"nct": "NCT07687368", "skip": "routine_care"}
+{"nct": "NCT00734409", "skip": "routine_care"}
+{"nct": "NCT01660256", "headline": "A stomach ulcer drug made into eye drops for dry eye", "why": "Rebamipide protects the stomach lining by boosting its mucus. The surface of the eye also depends on mucus to stay wet.", "who": "Adults with dry eye.", "how": "Patients used rebamipide (OPC-12759) eye drops or placebo drops for 4 weeks.", "measured": "damage to the eye surface seen with dye", "question": "Can rebamipide eye drops heal the eye surface in dry eye?", "_drafted": "2026-12-17"}
+{"nct": "NCT01791153", "skip": "not_surprising"}
+{"nct": "NCT00311090", "skip": "not_surprising"}
+{"nct": "NCT01252966", "skip": "duplicate_story"}
+{"nct": "NCT03153046", "headline": "A prebiotic supplement tested for thinking skills and weight gain in schizophrenia", "why": "Antipsychotics often cause weight gain, and thinking problems in schizophrenia are hard to treat. Prebiotics feed gut bacteria that may affect both.", "who": "Adults with schizophrenia.", "how": "Patients took a prebiotic (Bimuno) or a placebo.", "measured": "thinking test scores", "question": "Can prebiotics sharpen thinking and limit weight gain in schizophrenia?", "_drafted": "2026-12-17"}
+{"nct": "NCT00820027", "skip": "not_surprising"}
+{"nct": "NCT01351090", "skip": "not_surprising"}
+{"nct": "NCT02750917", "skip": "routine_care"}
+{"nct": "NCT02534610", "skip": "routine_care"}
+{"nct": "NCT00955279", "skip": "not_surprising"}
+{"nct": "NCT00687076", "skip": "not_surprising"}
+{"nct": "NCT01663402", "skip": "not_surprising"}
+{"nct": "NCT03096288", "skip": "not_surprising"}
+{"nct": "NCT03570697", "skip": "not_surprising"}
+{"nct": "NCT00599560", "skip": "mechanism_only"}
+{"nct": "NCT01976806", "headline": "An omega-3 fat tested for gum disease", "why": "DHA, an omega-3 fat from fish oil, switches on the body's own signals that end inflammation. Gum disease is driven by inflammation.", "who": "Adults with periodontitis.", "how": "Patients took docosahexaenoic acid (DHA) or a comparison capsule for 3 months.", "measured": "change in gum pocket depth", "question": "Can DHA calm periodontitis?", "_drafted": "2026-12-17"}
+{"nct": "NCT00394771", "skip": "not_surprising"}
+{"nct": "NCT00393198", "skip": "not_surprising"}
+{"nct": "NCT00320580", "skip": "not_surprising"}
+{"nct": "NCT00360490", "skip": "not_surprising"}
+{"nct": "NCT00647166", "skip": "not_surprising"}
+{"nct": "NCT00766038", "headline": "Growth hormone tested during rehabilitation after brain injury", "why": "Many people with traumatic brain injury make too little growth hormone afterwards, which may slow their thinking and recovery.", "who": "Adults in rehabilitation after a traumatic brain injury.", "how": "Patients took growth hormone or a placebo for 6 months.", "measured": "processing speed 6 months after injury", "question": "Can growth hormone speed thinking during brain injury rehabilitation?", "_drafted": "2026-12-17"}
+{"nct": "NCT01632215", "skip": "routine_care"}
+{"nct": "NCT00772148", "skip": "not_surprising"}
+{"nct": "NCT03548584", "skip": "not_surprising"}
+{"nct": "NCT01862640", "skip": "not_surprising"}
+{"nct": "NCT04173429", "skip": "routine_care"}
+{"nct": "NCT00945321", "skip": "not_surprising"}
+{"nct": "NCT03480009", "skip": "sensitive_topic"}
+{"nct": "NCT03755414", "skip": "not_surprising"}

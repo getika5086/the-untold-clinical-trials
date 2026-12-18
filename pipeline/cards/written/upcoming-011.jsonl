@@ -1,0 +1,41 @@
+{"nct": "NCT06942377", "headline": "A blood pressure pill being tested with hormone therapy for early endometrial cancer", "why": "Some women with early endometrial cancer want to keep their uterus, and take progesterone instead of surgery. Amlodipine, a calcium channel blocker for blood pressure, slowed endometrial cancer cells in lab work.", "who": "Women with early endometrial cancer choosing hormone treatment instead of surgery.", "how": "Patients get a progesterone regimen with or without amlodipine.", "measured": "how many have no cancer left on biopsy after 6 months", "question": "Does adding amlodipine to progesterone clear more early endometrial cancers?", "_drafted": "2026-12-17"}
+{"nct": "NCT05562349", "headline": "Part of a common antibiotic being tested for cocaine addiction", "why": "Clavulanic acid is the ingredient added to amoxicillin in Augmentin. In animal studies it boosted a brain glutamate transporter linked to drug craving.", "who": "Adults with cocaine use disorder.", "how": "Participants take clavulanic acid capsules or a placebo.", "measured": "relapse to cocaine use", "question": "Can clavulanic acid prevent relapse to cocaine use?", "_drafted": "2026-12-17"}
+{"nct": "NCT03418038", "headline": "High-dose vitamin C being tested with chemotherapy for lymphoma that came back", "why": "Through a drip, vitamin C reaches levels far above what food can give. At those levels it may make blood cancer cells more sensitive to chemotherapy, especially those with TET2 gene changes.", "who": "Adults with relapsed or refractory lymphoma, clonal cytopenia (CCUS) or chronic myelomonocytic leukemia.", "how": "Patients get intravenous ascorbic acid or a placebo with combination chemotherapy.", "measured": "how many respond to treatment (overall response rate)", "question": "Does adding intravenous vitamin C to chemotherapy change response in relapsed lymphoma?", "_drafted": "2026-12-17"}
+{"nct": "NCT06015022", "headline": "A green tea extract being tested to prevent liver cancer in cirrhosis", "why": "People with liver cirrhosis have a high chance of developing liver cancer, with no prevention beyond monitoring. EGCG, the main compound in green tea, blocked liver cancer in animal studies.", "who": "Adults with liver cirrhosis.", "how": "Participants take epigallocatechin gallate (EGCG) or a placebo.", "measured": "change in a blood signature linked to liver cancer risk (PLSec)", "question": "Can EGCG from green tea lower liver cancer risk signals in cirrhosis?", "_drafted": "2026-12-17"}
+{"nct": "NCT06315920", "headline": "A non-opioid painkiller being tested against morphine for sickle cell crises", "why": "Painful sickle cell crises are usually treated with morphine in the emergency room. Parecoxib, an injectable anti-inflammatory painkiller, could spare patients repeated opioid doses.", "who": "Adults with sickle cell disease arriving at the emergency department in a pain crisis.", "how": "Patients get one dose of intravenous parecoxib or morphine.", "measured": "pain at 60 minutes", "question": "How does parecoxib compare with morphine for sickle cell pain crises?", "_drafted": "2026-12-17"}
+{"nct": "NCT07654777", "skip": "not_surprising"}
+{"nct": "NCT07894835", "headline": "Wintergreen oil being tested for breathlessness in pneumonia", "why": "Wintergreen essential oil, mostly methyl salicylate, is used in comfort care and smells like a chest rub. Breathing it in might ease the feeling of breathlessness that makes pneumonia frightening.", "who": "Adults in hospital with pneumonia and breathlessness (dyspnea).", "how": "Patients inhale wintergreen essential oil, a placebo oil, another comparison, or wait.", "measured": "change in breathlessness score (Dyspnoea-12)", "question": "Can inhaling wintergreen oil ease breathlessness in pneumonia?", "_drafted": "2026-12-17"}
+{"nct": "NCT07393438", "headline": "A kidney stone drug being tested against drug-resistant tuberculosis", "why": "Acetohydroxamic acid blocks urease, an enzyme that bacteria use to make kidney stones. The tuberculosis germ also relies on urease, so blocking it might weaken resistant strains.", "who": "Adults with multidrug-resistant or rifampicin-resistant tuberculosis.", "how": "Patients get a short-course TB regimen with acetohydroxamic acid or a placebo.", "measured": "change in tuberculosis bacteria in sputum", "question": "Does adding acetohydroxamic acid to TB drugs clear resistant tuberculosis faster?", "_drafted": "2026-12-17"}
+{"nct": "NCT07756294", "skip": "not_surprising"}
+{"nct": "NCT06508099", "headline": "One large dose of vitamins A and D being tested to protect the gut after transplant", "why": "Graft-versus-host disease, where donor immune cells attack the body, often strikes the gut. Vitamins A and D shape gut immune cells and the gut lining.", "who": "Adults with leukemia or lymphoma having a donor stem cell transplant.", "how": "Patients get a single oral dose of vitamin A and vitamin D3 before conditioning, or routine care.", "measured": "gut graft-versus-host disease", "question": "Can one dose of vitamins A and D before transplant prevent gut graft-versus-host disease?", "_drafted": "2026-12-17"}
+{"nct": "NCT07673549", "headline": "An antiviral being tested for trigeminal nerve pain", "why": "Trigeminal neuralgia causes stabbing face pain, often with no known cause. One theory blames a dormant herpes virus in the nerve, which an antiviral like acyclovir could suppress.", "who": "Adults with idiopathic trigeminal neuralgia.", "how": "Patients take carbamazepine alone or carbamazepine with acyclovir or another antiviral.", "measured": "change in pain score", "question": "Does adding acyclovir to carbamazepine ease trigeminal neuralgia pain?", "_drafted": "2026-12-17"}
+{"nct": "NCT06928272", "headline": "A lung scarring drug and an arthritis pill being tested for long COVID", "why": "Long COVID may be driven by lingering inflammation and scarring. Pirfenidone is used for lung scarring and upadacitinib, a JAK inhibitor for arthritis, calms the immune system.", "who": "Adults in seven countries with long COVID symptoms for at least three months.", "how": "Participants take pirfenidone, upadacitinib, or matching placebos for 3 months.", "measured": "long COVID symptom burden", "question": "Can pirfenidone or upadacitinib ease long COVID symptoms?", "_drafted": "2026-12-17"}
+{"nct": "NCT07742553", "skip": "not_surprising"}
+{"nct": "NCT06420440", "skip": "not_surprising"}
+{"nct": "NCT07266883", "skip": "not_surprising"}
+{"nct": "NCT03449251", "skip": "mechanism_only"}
+{"nct": "NCT04071236", "skip": "not_surprising"}
+{"nct": "NCT07185724", "skip": "sensitive_topic"}
+{"nct": "NCT07926958", "skip": "routine_care"}
+{"nct": "NCT07737964", "skip": "routine_care"}
+{"nct": "NCT04286399", "skip": "routine_care"}
+{"nct": "NCT04422366", "skip": "routine_care"}
+{"nct": "NCT07546552", "skip": "sensitive_topic"}
+{"nct": "NCT07218913", "skip": "not_surprising"}
+{"nct": "NCT03762096", "skip": "not_surprising"}
+{"nct": "NCT05702463", "skip": "routine_care"}
+{"nct": "NCT07929597", "skip": "not_surprising"}
+{"nct": "NCT06671782", "skip": "not_surprising"}
+{"nct": "NCT05086614", "skip": "not_surprising"}
+{"nct": "NCT07963254", "skip": "not_surprising"}
+{"nct": "NCT06119581", "skip": "not_surprising"}
+{"nct": "NCT03688178", "skip": "unclear_what_tested"}
+{"nct": "NCT06463561", "skip": "not_surprising"}
+{"nct": "NCT06297096", "skip": "not_surprising"}
+{"nct": "NCT07508280", "skip": "not_surprising"}
+{"nct": "NCT04198766", "skip": "mislinked"}
+{"nct": "NCT02977780", "skip": "not_surprising"}
+{"nct": "NCT06402851", "skip": "routine_care"}
+{"nct": "NCT06798909", "skip": "routine_care"}
+{"nct": "NCT04731025", "skip": "routine_care"}
+{"nct": "NCT07559643", "skip": "routine_care"}

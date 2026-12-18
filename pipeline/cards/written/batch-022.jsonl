@@ -1,0 +1,70 @@
+{"nct": "NCT00520130", "skip": "not_surprising"}
+{"nct": "NCT03092674", "skip": "not_surprising"}
+{"nct": "NCT00046891", "skip": "not_surprising"}
+{"nct": "NCT00463580", "headline": "A Crohn's disease drug tested for depression that resists treatment", "why": "Some people with stubborn depression have high levels of inflammatory signals in the blood. Infliximab, used for Crohn's disease and arthritis, blocks one of them (TNF).", "who": "Adults with treatment-resistant major depression.", "how": "Participants got three infliximab or placebo infusions over six weeks.", "measured": "depression scores (HDRS-17) over twelve weeks", "_drafted": "2026-12-16"}
+{"nct": "NCT00925600", "skip": "mechanism_only"}
+{"nct": "NCT04521114", "headline": "An HIV antibody tested for fatty liver disease", "why": "Leronlimab blocks CCR5, a doorway HIV uses to enter cells. CCR5 also draws inflammatory cells into a fatty liver.", "who": "Adults with nonalcoholic steatohepatitis (NASH).", "how": "Participants got weekly leronlimab or placebo injections for 13 weeks.", "measured": "liver fat on MRI at week 14", "_drafted": "2026-12-16"}
+{"nct": "NCT00690534", "skip": "not_surprising"}
+{"nct": "NCT00806819", "skip": "mislinked"}
+{"nct": "NCT04747314", "skip": "not_surprising"}
+{"nct": "NCT00210509", "skip": "not_surprising"}
+{"nct": "NCT02668952", "skip": "routine_care"}
+{"nct": "NCT04174638", "skip": "not_surprising"}
+{"nct": "NCT00591747", "skip": "not_surprising"}
+{"nct": "NCT01186367", "skip": "not_surprising"}
+{"nct": "NCT00107172", "skip": "not_surprising"}
+{"nct": "NCT01896557", "skip": "mechanism_only"}
+{"nct": "NCT01978184", "skip": "not_surprising"}
+{"nct": "NCT00605072", "skip": "not_surprising"}
+{"nct": "NCT04519164", "skip": "not_surprising"}
+{"nct": "NCT04456920", "skip": "not_surprising"}
+{"nct": "NCT00723398", "skip": "unclear_what_tested"}
+{"nct": "NCT00463385", "skip": "not_surprising"}
+{"nct": "NCT00770328", "skip": "not_surprising"}
+{"nct": "NCT02461758", "skip": "not_surprising"}
+{"nct": "NCT01507103", "skip": "not_surprising"}
+{"nct": "NCT03190265", "skip": "not_surprising"}
+{"nct": "NCT02269371", "headline": "Ear acupuncture added to a weight-loss programme", "why": "Ear acupuncture at points said to curb appetite is a popular add-on for weight loss, but few rigorous trials have tested it.", "who": "Adults with obesity starting a standard weight-loss programme.", "how": "Participants had ear (auricular) acupuncture or sham acupuncture alongside the programme.", "measured": "weight change at 24 weeks", "_drafted": "2026-12-16"}
+{"nct": "NCT02863445", "headline": "A double dose of the morning-after pill tested in women with obesity", "why": "The levonorgestrel morning-after pill fails more often in women with obesity, possibly because less of the drug reaches the blood. Doubling the dose might make up for that.", "who": "Women with obesity.", "how": "Participants took the standard or a double dose of levonorgestrel emergency contraception.", "measured": "the number of women whose ovulation was blocked", "_drafted": "2026-12-16"}
+{"nct": "NCT04466241", "skip": "not_surprising"}
+{"nct": "NCT00747214", "skip": "not_surprising"}
+{"nct": "NCT01643382", "skip": "not_surprising"}
+{"nct": "NCT07149961", "headline": "Turmeric and black pepper extract tested after a heart attack", "why": "Curcumin, from turmeric, calms inflammation in lab studies, and piperine, from black pepper, boosts how much the body absorbs. Inflammation after a heart attack can add to heart damage.", "who": "Adults having emergency stenting for an ST elevation myocardial infarction (STEMI).", "how": "Participants took curcumin plus piperine or a placebo, starting before the procedure.", "measured": "the inflammation marker hsCRP at day 28", "_drafted": "2026-12-16"}
+{"nct": "NCT00574847", "headline": "An antidepressant tested to protect the heart from mental stress", "why": "In some people with heart disease, mental stress cuts blood flow to the heart muscle. Escitalopram, a common antidepressant, may blunt the body's stress response.", "who": "Adults with heart disease (myocardial ischemia) whose heart blood flow dropped during mental stress tests.", "how": "Participants took escitalopram or a placebo for six weeks.", "measured": "the percentage of people with no stress-induced drop in heart blood flow", "_drafted": "2026-12-16"}
+{"nct": "NCT03269344", "skip": "not_surprising"}
+{"nct": "NCT05177484", "skip": "not_surprising"}
+{"nct": "NCT00962988", "skip": "not_surprising"}
+{"nct": "NCT00623922", "skip": "not_surprising"}
+{"nct": "NCT01807234", "skip": "not_surprising"}
+{"nct": "NCT03896009", "skip": "not_surprising"}
+{"nct": "NCT01248468", "skip": "not_surprising"}
+{"nct": "NCT00483717", "skip": "not_surprising"}
+{"nct": "NCT07843563", "skip": "not_surprising"}
+{"nct": "NCT02363738", "skip": "duplicate_story"}
+{"nct": "NCT00818779", "skip": "mechanism_only"}
+{"nct": "NCT00968708", "skip": "not_surprising"}
+{"nct": "NCT00414609", "skip": "not_surprising"}
+{"nct": "NCT00853827", "skip": "not_surprising"}
+{"nct": "NCT04941482", "skip": "not_surprising"}
+{"nct": "NCT01356823", "skip": "not_surprising"}
+{"nct": "NCT02748330", "skip": "not_surprising"}
+{"nct": "NCT03437044", "skip": "not_surprising"}
+{"nct": "NCT00389870", "skip": "not_surprising"}
+{"nct": "NCT00164749", "skip": "duplicate_story"}
+{"nct": "NCT03280615", "skip": "not_surprising"}
+{"nct": "NCT01059864", "skip": "not_surprising"}
+{"nct": "NCT02343601", "skip": "not_surprising"}
+{"nct": "NCT04076241", "headline": "Yoga breathing added to osteopathic treatment for high blood pressure in the lungs", "why": "Yoga breathing exercises like alternate-nostril breathing may raise nitric oxide, a gas that relaxes blood vessels in the lungs.", "who": "Adults with pulmonary arterial hypertension.", "how": "Participants had osteopathic manipulative treatment with yoga respiratory training, osteopathic treatment alone, or neither.", "measured": "lung function (FVC and FEV1) at eight weeks", "_drafted": "2026-12-16"}
+{"nct": "NCT00004563", "skip": "not_surprising"}
+{"nct": "NCT01313780", "skip": "not_surprising"}
+{"nct": "NCT01885182", "skip": "not_surprising"}
+{"nct": "NCT01087073", "skip": "not_surprising"}
+{"nct": "NCT01721343", "skip": "not_surprising"}
+{"nct": "NCT05894577", "skip": "duplicate_story"}
+{"nct": "NCT03289520", "skip": "not_surprising"}
+{"nct": "NCT01436500", "skip": "mechanism_only"}
+{"nct": "NCT01662791", "skip": "not_surprising"}
+{"nct": "NCT01358734", "skip": "not_surprising"}
+{"nct": "NCT00125593", "skip": "not_surprising"}
+{"nct": "NCT00680017", "skip": "not_surprising"}
+{"nct": "NCT00191646", "skip": "not_surprising"}

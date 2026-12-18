@@ -1,0 +1,30 @@
+{"nct": "NCT00326222", "skip": "not_surprising"}
+{"nct": "NCT04440007", "headline": "A lung cancer pill tested in people in hospital with COVID-19", "why": "Abivertinib was developed for lung cancer, but it also blocks an enzyme (BTK) in immune cells that can drive the runaway inflammation of severe COVID-19.", "who": "Adults in hospital with COVID-19.", "how": "Participants took abivertinib plus standard care, or standard care alone.", "measured": "the percentage of people alive and free of respiratory failure at day 28", "_drafted": "2026-12-16"}
+{"nct": "NCT05162846", "skip": "not_surprising"}
+{"nct": "NCT00201838", "headline": "A rheumatoid arthritis drug added to chemo for pancreatic cancer", "why": "TNF, an inflammatory signal, drives the weight loss and wasting of advanced cancer and may feed tumour growth. Etanercept, a rheumatoid arthritis drug, blocks TNF.", "who": "Adults with advanced pancreatic adenocarcinoma who had not had chemotherapy.", "how": "Participants got gemcitabine chemotherapy with or without etanercept injections.", "measured": "the percentage of people whose cancer had not grown after six months", "_drafted": "2026-12-16"}
+{"nct": "NCT01536379", "headline": "A lupus drug tested to prevent kidney transplant rejection", "why": "B cells make the antibodies that can attack a new kidney. Belimumab, a lupus drug, starves B cells of a survival signal they need.", "who": "Adults receiving a kidney transplant.", "how": "Participants got belimumab or a placebo infusion every four weeks for 24 weeks, with their usual anti-rejection drugs.", "measured": "the number of new (naive) B cells in the blood at week 24", "_drafted": "2026-12-16"}
+{"nct": "NCT03457727", "skip": "mechanism_only"}
+{"nct": "NCT03223883", "headline": "Curcumin, the spice in turmeric, tested for blood vessels and memory in kidney disease", "why": "People with chronic kidney disease have stiff, inflamed blood vessels and are prone to memory decline. Curcumin, the yellow compound in turmeric, calms inflammation in lab studies.", "who": "Adults with chronic kidney disease.", "how": "Participants took curcumin or a placebo supplement for twelve months.", "measured": "how well the main arm artery widened in response to blood flow", "_drafted": "2026-12-16"}
+{"nct": "NCT01354314", "headline": "An antidepressant and an antifungal tested for HIV-related memory problems", "why": "In lab tests of thousands of drugs, paroxetine (an antidepressant) and fluconazole (an antifungal) protected nerve cells from HIV-related damage.", "who": "Adults with HIV-associated neurocognitive disorder.", "how": "Participants took paroxetine, fluconazole, both, or placebos for 24 weeks.", "measured": "levels of a nerve-damage fat (ceramide) in spinal fluid", "_drafted": "2026-12-16"}
+{"nct": "NCT03263442", "headline": "High-dose vitamin B1 drips tested to prevent delirium after stem cell transplant", "why": "Thiamine (vitamin B1) runs low in many very ill patients, and low thiamine can cause confusion. Delirium is common after stem cell transplants.", "who": "Adults having a donor stem cell transplant.", "how": "Participants got high-dose thiamine or a placebo by drip three times a day for seven days.", "measured": "the percentage of people who developed delirium", "_drafted": "2026-12-16"}
+{"nct": "NCT00784810", "skip": "not_surprising"}
+{"nct": "NCT02490293", "skip": "not_surprising"}
+{"nct": "NCT04386057", "skip": "duplicate_story"}
+{"nct": "NCT04340557", "skip": "not_surprising"}
+{"nct": "NCT02512302", "skip": "mechanism_only"}
+{"nct": "NCT04742673", "headline": "An ADHD drug given by drip tested for delirium in intensive care", "why": "Guanfacine, used for ADHD and blood pressure, calms the stress chemical noradrenaline in the brain's frontal lobes. Overactive stress signalling may drive delirium in critically ill people.", "who": "Adults in intensive care with delirium.", "how": "Participants got guanfacine or a placebo by drip when delirium appeared.", "measured": "days alive without delirium or coma over two weeks", "_drafted": "2026-12-16"}
+{"nct": "NCT01931527", "skip": "not_surprising"}
+{"nct": "NCT04595084", "skip": "not_surprising"}
+{"nct": "NCT01478594", "skip": "not_surprising"}
+{"nct": "NCT00171132", "skip": "not_surprising"}
+{"nct": "NCT01663103", "headline": "An autoinflammatory disease drug tested for blood vessel health in kidney disease", "why": "Chronic inflammation may explain why people with kidney disease have so much heart disease. Rilonacept, used for rare fever syndromes, traps the inflammatory signal interleukin-1.", "who": "Adults with chronic kidney disease (renal insufficiency).", "how": "Participants got rilonacept or a placebo injection for twelve weeks.", "measured": "how well the main arm artery widened in response to blood flow", "_drafted": "2026-12-16"}
+{"nct": "NCT02661178", "skip": "mechanism_only"}
+{"nct": "NCT00504582", "skip": "not_surprising"}
+{"nct": "NCT01295814", "headline": "A rheumatoid arthritis drug tested for painful bladder syndrome", "why": "Interstitial cystitis causes bladder pain and urgency with no clear cause, and inflammation may play a part. Adalimumab blocks the inflammatory signal TNF.", "who": "Adults with interstitial cystitis.", "how": "Participants got adalimumab or a placebo injection every two weeks for twelve weeks.", "measured": "bladder symptom and problem scores after twelve weeks", "_drafted": "2026-12-16"}
+{"nct": "NCT02910154", "skip": "not_surprising"}
+{"nct": "NCT01544348", "skip": "mechanism_only"}
+{"nct": "NCT00638989", "skip": "mechanism_only"}
+{"nct": "NCT01105130", "skip": "not_surprising"}
+{"nct": "NCT00666978", "skip": "mislinked"}
+{"nct": "NCT00790569", "skip": "mislinked"}
+{"nct": "NCT04854941", "skip": "not_surprising"}

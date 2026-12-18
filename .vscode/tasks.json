@@ -1,0 +1,25 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build site",
+      "type": "shell",
+      "command": "python3 -m tested.site --snapshot 2026-12-10",
+      "options": { "cwd": "${workspaceFolder}/pipeline" },
+      "problemMatcher": []
+    },
+    {
+      "label": "Serve site on localhost:8000",
+      "type": "shell",
+      "command": "python3 -m http.server 8000 --bind 127.0.0.1 -d site",
+      "options": { "cwd": "${workspaceFolder}/pipeline" },
+      "dependsOn": "Build site",
+      "isBackground": true,
+      "problemMatcher": {
+        "pattern": { "regexp": "^__never__$" },
+        "background": { "activesBegin": ".", "beginsPattern": "^Serving HTTP", "endsPattern": "^Serving HTTP" }
+      },
+      "group": { "kind": "build", "isDefault": true }
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How it works · The Untold Clinical Trials</title>
+<meta name="description" content="Old drugs and everyday things, tested for new conditions. Real human trials of unexpected treatments, ranked by how surprising they are, with what was found.">
+<meta property="og:site_name" content="The Untold Clinical Trials">
+<meta property="og:title" content="How it works · The Untold Clinical Trials">
+<meta property="og:description" content="Old drugs and everyday things, tested for new conditions. Real human trials of unexpected treatments, ranked by how surprising they are, with what was found.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css?v=2a2ff84e">
+<meta name="theme-color" content="#C9D4E0">
+<script src="assets/site.js?v=2a2ff84e" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="page">
+<header class="top"><div class="wide">
+<a class="brand" href="index.html"><i aria-hidden="true"></i>The Untold Clinical Trials</a>
+<nav aria-label="Main" class="mainnav"><a class="nav" href="explore.html">Search all trials</a><a class="nav" href="index.html#topics">Topics</a><a class="nav" href="method.html" aria-current="page">How it works</a></nav>
+</div></header>
+<div class="notice" role="note"><div class="wide"><b>Not medical advice.</b><span>For curiosity and education only. Not medical advice. Talk to a clinician before changing any treatment.</span></div></div>
+<main id="main">
+<div class="wrap prose">
+<div class="trial-head"><h1 class="h-xl">How we pick trials</h1>
+<p class="lede">Everything here comes from public trial records. We score every trial in the registry for how unexpected it is, read the most surprising ones, and keep the ones that hold up. Labels and checks are applied by fixed rules, the same way every time.</p></div>
+
+<h2>Sources</h2>
+<p>Every trial comes from <a href="https://clinicaltrials.gov/">ClinicalTrials.gov</a>, the public registry of human studies. This release uses a copy of the registry taken on 2026-12-10. Each trial page links to the trial record, and to the paper when the registry lists one.</p>
+
+<h2>The surprise score</h2>
+<p>The registry tags every trial with standard (MeSH) categories for its condition and its treatment. We count how often each kind of treatment has been tested for each kind of condition across the whole registry. A pairing that almost never happens, compared with how common each side is on its own, scores high. Each trial page shows the counts behind its score, for example “Of 2,664 trials on neurologic manifestations, only 3 tested antirheumatic agents.”</p>
+<p>Before scoring, four filters drop pairings that only look odd because of how records are filled in, such as background drugs everyone in a trial gets. The shortlist also caps how many trials one pairing, one treatment or one condition can fill.</p>
+
+<h2>Reading and picking</h2>
+<p>We read 3,180 shortlisted trials. For each one, we either set it aside with a reason, or picked it and described it in plain words: the question the trial asked, the idea, who took part, what they did, what they measured, and a headline. We use AI to help draft these descriptions. The finding, the label, the numbers and the links come straight from the trial record.</p>
+<p>Each trial page also shows facts that code copies straight from the trial record: the main measure's posted numbers for each group, the posted p-value in plain words, how many people finished in each group, how many had serious side effects, and, near the top, the first few sentences of the researchers' own summary, with doses removed. When the registry splits a measure into several time points, the page shows the one the posted test compared, or else the last one.</p>
+<div class="box" style="margin:22px 0"><span class="kicker">Why we set aside 2,241 of 3,180 trials</span><div class="hbar"><span>Not surprising once read</span><div class="t"><div style="width:100.0%"></div></div><span class="v">1,617</span></div><div class="hbar"><span>Routine or supportive care</span><div class="t"><div style="width:11.6%"></div></div><span class="v">188</span></div><div class="hbar"><span>Same idea as another trial we picked</span><div class="t"><div style="width:9.2%"></div></div><span class="v">148</span></div><div class="hbar"><span>A lab or drug-level study, no reader question</span><div class="t"><div style="width:9.0%"></div></div><span class="v">146</span></div><div class="hbar"><span>Registry tagged the wrong drug or condition</span><div class="t"><div style="width:4.6%"></div></div><span class="v">74</span></div><div class="hbar"><span>Touches a topic we leave out</span><div class="t"><div style="width:1.9%"></div></div><span class="v">30</span></div><div class="hbar"><span>The condition was who enrolled, not what was tested</span><div class="t"><div style="width:1.3%"></div></div><span class="v">21</span></div><div class="hbar"><span>Unclear what was tested</span><div class="t"><div style="width:1.1%"></div></div><span class="v">17</span></div></div>
+
+<h2>Evidence labels</h2>
+<div class="scroll"><table class="tech"><thead><tr><th>Label</th><th>Rule</th><th class="n">Trials</th></tr></thead><tbody><tr><td><span class="pill pill-e">Single study, effect reported</span></td><td>One study ran a statistical test on its main measure and reported a difference between groups. It has not been repeated yet.</td><td class="n">54</td></tr><tr><td><span class="pill pill-n">Single study, no effect found</span></td><td>One study ran a statistical test on its main measure and found no clear difference between groups.</td><td class="n">137</td></tr><tr><td><span class="pill pill-u">Unclear</span></td><td>The trial posted no usable statistical test of its main measure, or posted no results, so we can&#x27;t say what it found.</td><td class="n">388</td></tr><tr><td><span class="pill pill-s">Still being tested</span></td><td>The trial is still running, so there are no results yet. We show what is being tested and when results are expected.</td><td class="n">360</td></tr></tbody></table></div>
+<p>A trial that posted results without a statistical test is <strong>Unclear</strong>, never “no effect”. A trial with several main measures is labelled on the first one listed. On trials labelled “effect reported”, one sentence says which way the difference went, using the posted numbers. Unclear trials say why they are unclear: no results posted, results posted without a test comparing the groups, a test without a usable p-value, or a trial designed only to show a treatment is no worse than another.</p>
+
+<p><strong>Still being tested</strong> means the trial hasn't finished. They are scored on the same scale and pass the same checks, but the number of people is the planned number, and instead of a finding we give the trial's status and the date it expects its main results, as listed in the registry. They appear in their own section on each question page, never mixed in with finished trials.</p>
+
+<h2>Checks</h2>
+<div class="scroll"><table class="tech"><tbody><tr><td><strong>G1</strong></td><td>Every trial we show is on our shortlist, with a stable ID.</td></tr><tr><td><strong>G2</strong></td><td>Every number in the text appears in the trial record.</td></tr><tr><td><strong>G3</strong></td><td>The text names the tested treatment and the condition, and uses no design words the trial didn&#x27;t have (such as placebo or blinded).</td></tr><tr><td><strong>G4</strong></td><td>No banned words (cure, breakthrough, safe, works and others) and no doses.</td></tr><tr><td><strong>G5</strong></td><td>The text doesn&#x27;t contradict the evidence label: no result words on the written fields, and the finding sentence is set by code.</td></tr><tr><td><strong>G6</strong></td><td>Length limits on every field.</td></tr><tr><td><strong>G7</strong></td><td>Sensitive topics and trials that include children are left out before scoring.</td></tr><tr><td><strong>G9</strong></td><td>On trials with a reported effect, the sentence saying which way it went must use only numbers from the record, with no banned words or doses.</td></tr></tbody></table></div>
+<p>In this release, 939 of the 939 trials we picked passed every check and are on the site. 0 were held back.</p>
+
+<h2>Limits</h2>
+<ul><li>The plain-language descriptions are drafted with AI and checked by automated rules, not edited line by line, so a subtle wording error can get through.</li>
+<li>The label uses posted results only. A trial whose results are only in a paper is Unclear.</li>
+<li>A surprising pairing is not a promising one. Most of these ideas did not become treatments.</li>
+<li>“What came next” (later papers citing a trial) is not shown yet.</li></ul>
+
+<h2 id="report">Report a problem</h2>
+<p>If something looks wrong, note the trial ID (it starts with NCT) and tell us what's wrong. We can take a trial off the site quickly, and its link then shows a short notice instead of breaking.</p>
+
+<h2>Data</h2>
+<p>Every trial we picked is available as <a href="data/trials.csv">CSV</a> and <a href="data/trials.json">JSON</a>, with its surprise score and the counts behind it. Trial abstracts are never included.</p>
+<p class="small">For curiosity and education only. Not medical advice. Talk to a clinician before changing any treatment.</p>
+</div>
+</main>
+<footer class="site"><div class="wide">
+<div style="max-width:560px;display:flex;flex-direction:column;gap:10px">
+<span class="brand" style="font-size:18px"><i aria-hidden="true"></i>The Untold Clinical Trials</span>
+<p class="small" style="margin:0;color:var(--ink2)">Old drugs and everyday things, tested for new conditions.</p>
+<p class="small" style="margin:0;color:var(--ink3)">For curiosity and education only. Not medical advice. Talk to a clinician before changing any treatment. This site is not for choosing a treatment. For trusted health information, see <a href="https://medlineplus.gov/">MedlinePlus</a>.</p>
+</div>
+<nav aria-label="Footer" style="display:flex;flex-wrap:wrap;gap:20px;font-size:14px">
+<a href="method.html">How it works</a>
+<a href="method.html#report">Report a problem</a>
+<a href="data/trials.csv">Download the data</a>
+</nav>
+</div></footer>
+</div>
+</body>
+</html>

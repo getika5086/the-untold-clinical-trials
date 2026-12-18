@@ -1,0 +1,45 @@
+{"nct": "NCT05132660", "headline": "A Parkinson's drug being tested to slow early diabetic eye disease", "why": "Before blood vessel damage shows up in diabetic retinopathy, the retina's electrical signals slow down, and dopamine in the eye seems to fall. Levodopa, the main Parkinson's drug, restores dopamine.", "who": "Veterans with diabetes whose retinal signals are delayed but who have little or no visible retinopathy.", "how": "Participants take levodopa with carbidopa (Sinemet CR) or a placebo.", "measured": "retinal electrical activity (electroretinogram)", "question": "Can levodopa protect retinal function in early diabetic retinopathy?", "_drafted": "2026-12-17"}
+{"nct": "NCT05184582", "headline": "Exercise during chemotherapy being tested for how breast tumors respond", "why": "Exercise is known to ease side effects of cancer treatment. This large trial asks whether it might also make chemotherapy before surgery hit the breast tumor harder.", "who": "Adults with breast cancer having chemotherapy before surgery.", "how": "Patients do two supervised physical training sessions a week during chemotherapy or get standard care.", "measured": "how many have no invasive tumor left at surgery (pathological complete response)", "question": "Does exercise during chemotherapy make it more likely no breast tumor is left at surgery?", "_drafted": "2026-12-17"}
+{"nct": "NCT07072910", "headline": "A hormone drug being tested to prevent migraines", "why": "Dopamine signaling seems to play a part in migraine attacks. Cabergoline, a dopamine drug used for hormone disorders, stays in the body long enough to take just once a week.", "who": "Adults with episodic migraine on 4 to 14 days a month.", "how": "Participants take cabergoline or a placebo once a week on top of their usual treatment.", "measured": "change in monthly migraine days", "question": "Can once-weekly cabergoline prevent migraine days?", "_drafted": "2026-12-17"}
+{"nct": "NCT06558773", "headline": "A drug for a rare genetic disorder being tested with immunotherapy for bowel cancer", "why": "Eliglustat, a Gaucher disease drug, blocks production of certain fatty molecules. Tumors use those molecules to hide from immune cells, so blocking them might wake up immunotherapy in bowel cancers that usually ignore it.", "who": "Adults with previously treated pMMR/MSS metastatic colorectal cancer.", "how": "Patients get immunotherapy with regorafenib, eliglustat, or both.", "measured": "how many tumors shrink (objective response rate)", "question": "Can adding eliglustat to immunotherapy shrink pMMR colorectal cancer?", "_drafted": "2026-12-17"}
+{"nct": "NCT07872696", "headline": "Iron supplements being tested alongside chemotherapy and immunotherapy for stomach cancer", "why": "Iron usually raises cancer concerns, but lab studies show extra iron can push tumor cells into a kind of cell death called ferroptosis. This trial pairs common iron pills with treatment before surgery.", "who": "Adults with locally advanced gastric cancer.", "how": "Patients get serplulimab immunotherapy and SOX chemotherapy with ferrous succinate or ferrous sulfate.", "measured": "how many have no tumor left at surgery (pathological complete response)", "question": "Can iron supplements make chemoimmunotherapy clear more stomach tumors before surgery?", "_drafted": "2026-12-17"}
+{"nct": "NCT07829185", "skip": "not_surprising"}
+{"nct": "NCT07596992", "skip": "not_surprising"}
+{"nct": "NCT06968208", "skip": "not_surprising"}
+{"nct": "NCT07271771", "skip": "mechanism_only"}
+{"nct": "NCT05284552", "skip": "mechanism_only"}
+{"nct": "NCT05943457", "headline": "Vitamin K2 being tested to prevent migraines", "why": "People with migraine tend to have stiffer arteries. Vitamin K2 is involved in keeping calcium out of artery walls, so it might ease both.", "who": "Adults with episodic migraine.", "how": "Participants take vitamin K2 (menaquinone-7) or a placebo daily for six months.", "measured": "change in monthly migraine days", "question": "Can vitamin K2 prevent migraine days?", "_drafted": "2026-12-17"}
+{"nct": "NCT07804381", "headline": "A diabetes pill being tested to slow early Parkinson's disease", "why": "Diabetes drugs that act on the GLP-1 hormone have given hints of slowing Parkinson's disease. Sitagliptin raises GLP-1 levels in pill form.", "who": "Adults with early-stage Parkinson's disease.", "how": "Participants take sitagliptin or a placebo daily for 72 weeks.", "measured": "time until movement symptoms progress", "question": "Can sitagliptin slow movement decline in early Parkinson's disease?", "_drafted": "2026-12-17"}
+{"nct": "NCT06789900", "headline": "A cancer drug and football training being tested to prevent bone loss after menopause", "why": "Women lose a lot of bone in the years after menopause. Everolimus, a drug for cancer and transplants, blocks a growth pathway linked to aging tissue, and team football training puts bones under load.", "who": "Postmenopausal women.", "how": "Participants take weekly everolimus, do structured football fitness training, both, or neither.", "measured": "a blood marker of new bone formation (P1NP)", "question": "Can everolimus or football training protect bone after menopause?", "_drafted": "2026-12-17"}
+{"nct": "NCT06869291", "headline": "A blood thinner being tested for yellow cholesterol patches on the eyelids", "why": "Xanthelasma are yellowish fatty deposits on the eyelids, usually removed by surgery or laser. Heparin, a blood thinner, may help break down the fat after the patches are pierced with fine needles.", "who": "Adults with xanthelasma palpebrarum.", "how": "Patches get multi-tunnel needle treatment, heparin injections, or both.", "measured": "how much of each patch fades", "question": "Does combining needle treatment with heparin fade eyelid xanthelasma more?", "_drafted": "2026-12-17"}
+{"nct": "NCT07786467", "headline": "Osteopathic manipulation being tested to boost flu shot responses", "why": "The lymphatic system carries immune cells and vaccine signals around the body. Osteopathic 'lymphatic pump' techniques press on the chest to move lymph, and might strengthen the response to an influenza vaccine.", "who": "Older adults and people with excess weight getting a seasonal influenza vaccine.", "how": "Participants get full osteopathic manipulation, a thoracic pump only, or no manipulation after vaccination.", "measured": "antibody levels against influenza (hemagglutinin inhibition)", "question": "Can osteopathic manipulation raise antibody responses to the influenza vaccine?", "_drafted": "2026-12-17"}
+{"nct": "NCT05881135", "skip": "not_surprising"}
+{"nct": "NCT07409129", "skip": "routine_care"}
+{"nct": "NCT03648814", "skip": "routine_care"}
+{"nct": "NCT06832605", "skip": "not_surprising"}
+{"nct": "NCT03318094", "skip": "mechanism_only"}
+{"nct": "NCT03772834", "skip": "not_surprising"}
+{"nct": "NCT07619898", "skip": "not_surprising"}
+{"nct": "NCT07772453", "skip": "routine_care"}
+{"nct": "NCT07053319", "skip": "mechanism_only"}
+{"nct": "NCT07895498", "skip": "duplicate_story"}
+{"nct": "NCT07752134", "skip": "not_surprising"}
+{"nct": "NCT07429734", "skip": "not_surprising"}
+{"nct": "NCT05155137", "skip": "not_surprising"}
+{"nct": "NCT07605130", "skip": "not_surprising"}
+{"nct": "NCT06106308", "skip": "not_surprising"}
+{"nct": "NCT04934228", "skip": "mechanism_only"}
+{"nct": "NCT07385989", "skip": "not_surprising"}
+{"nct": "NCT07225504", "skip": "not_surprising"}
+{"nct": "NCT07877948", "skip": "not_surprising"}
+{"nct": "NCT07772609", "skip": "not_surprising"}
+{"nct": "NCT07284316", "skip": "not_surprising"}
+{"nct": "NCT07836491", "skip": "not_surprising"}
+{"nct": "NCT05097365", "skip": "mechanism_only"}
+{"nct": "NCT06482853", "skip": "mechanism_only"}
+{"nct": "NCT07786961", "skip": "not_surprising"}
+{"nct": "NCT07694791", "skip": "not_surprising"}
+{"nct": "NCT06780865", "skip": "not_surprising"}
+{"nct": "NCT05059678", "skip": "not_surprising"}
+{"nct": "NCT05455606", "skip": "not_surprising"}
+{"nct": "NCT06525350", "skip": "not_surprising"}

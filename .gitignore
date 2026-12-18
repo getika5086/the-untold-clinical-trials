@@ -1,0 +1,8 @@
+# Registry snapshots and intermediate data are large and rebuilt by the pipeline
+pipeline/data/
+pipeline/*.log
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+.vercel/

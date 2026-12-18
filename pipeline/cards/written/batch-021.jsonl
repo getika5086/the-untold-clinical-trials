@@ -1,0 +1,60 @@
+{"nct": "NCT01577329", "skip": "not_surprising"}
+{"nct": "NCT00535925", "skip": "mislinked"}
+{"nct": "NCT00038103", "skip": "not_surprising"}
+{"nct": "NCT04246697", "skip": "routine_care"}
+{"nct": "NCT02352090", "skip": "not_surprising"}
+{"nct": "NCT00951912", "headline": "Purified soy compounds tested for blood sugar in type 2 diabetes", "why": "Genistein and daidzein are the main isoflavones in soy, plant compounds that act a little like estrogen. Few studies had tested them purified rather than as soy foods.", "who": "Adults with type 2 diabetes.", "how": "Participants took genistein or daidzein with soy protein, or a placebo, daily for six months.", "measured": "fasting blood sugar after six months", "_drafted": "2026-12-16"}
+{"nct": "NCT00002520", "skip": "not_surprising"}
+{"nct": "NCT03416127", "headline": "Bee glue (propolis) compared with metformin for type 2 diabetes", "why": "Propolis is a resin bees collect from trees to seal their hives. It contains plant compounds that acted on blood sugar in animal studies.", "who": "Adults with newly found type 2 diabetes not yet on medicines.", "how": "Participants took propolis, metformin or a placebo twice a day for twelve weeks.", "measured": "fasting blood sugar at week 12", "_drafted": "2026-12-16"}
+{"nct": "NCT00008385", "skip": "not_surprising"}
+{"nct": "NCT01511276", "skip": "not_surprising"}
+{"nct": "NCT00711958", "skip": "not_surprising"}
+{"nct": "NCT02017171", "headline": "A gout drug tested to protect the kidneys in type 1 diabetes", "why": "High uric acid, the cause of gout, predicts faster kidney decline in type 1 diabetes. Allopurinol cuts uric acid.", "who": "Adults with type 1 diabetes and early kidney disease (diabetic nephropathy).", "how": "Participants took allopurinol or a placebo for three years.", "measured": "kidney filtering function (GFR) after a two-month break from the drug", "_drafted": "2026-12-16"}
+{"nct": "NCT03852524", "skip": "not_surprising"}
+{"nct": "NCT00528970", "skip": "not_surprising"}
+{"nct": "NCT03038867", "headline": "Does a common antidepressant damage sperm? A test in healthy men", "why": "Men taking antidepressants like duloxetine sometimes have more damaged sperm DNA, which may affect fertility. Researchers tested this directly in healthy volunteers.", "who": "Healthy, fertile men not on antidepressants.", "how": "Participants took duloxetine or a placebo daily for about six weeks.", "measured": "the number of men with abnormal sperm DNA damage (male infertility) at six weeks", "_drafted": "2026-12-16"}
+{"nct": "NCT02260388", "headline": "A heart rhythm drug compared with three nerve-pain drugs for numb, painful feet", "why": "Mexiletine, an old heart rhythm drug, blocks the same sodium channels that misfire in damaged nerves. Researchers compared it with three usual nerve-pain medicines.", "who": "Adults with cryptogenic sensory polyneuropathy, nerve damage with no known cause.", "how": "Participants took nortriptyline, duloxetine, pregabalin or mexiletine for twelve weeks.", "measured": "the percentage of people whose pain halved", "_drafted": "2026-12-16"}
+{"nct": "NCT01594333", "headline": "A low-dose arthritis drug tested to prevent heart attacks", "why": "Inflammation inside arteries drives heart attacks. Low-dose methotrexate calms inflammation in rheumatoid arthritis, and people with arthritis taking it had fewer heart attacks.", "who": "Adults with heart disease and type 2 diabetes or metabolic syndrome who had had a heart attack or blocked arteries (cardiovascular disease).", "how": "Participants took low-dose methotrexate or a placebo weekly.", "measured": "the number of major heart and stroke events", "_drafted": "2026-12-16"}
+{"nct": "NCT00125528", "headline": "An old tuberculosis antibiotic tested for chronic low back pain", "why": "In rats, D-cycloserine, a tuberculosis antibiotic, eased long-lasting nerve pain by acting on brain learning receptors (NMDA) that may lock in pain.", "who": "Adults with chronic low back pain.", "how": "Participants took D-cycloserine or a placebo twice a day for six weeks.", "measured": "pain ratings after six weeks", "_drafted": "2026-12-16"}
+{"nct": "NCT01744496", "skip": "not_surprising"}
+{"nct": "NCT02787044", "skip": "duplicate_story"}
+{"nct": "NCT04016415", "skip": "not_surprising"}
+{"nct": "NCT04214600", "skip": "not_surprising"}
+{"nct": "NCT03207711", "skip": "not_surprising"}
+{"nct": "NCT03073980", "skip": "routine_care"}
+{"nct": "NCT00545233", "skip": "not_surprising"}
+{"nct": "NCT01293032", "skip": "not_surprising"}
+{"nct": "NCT00211133", "skip": "not_surprising"}
+{"nct": "NCT01996839", "skip": "not_surprising"}
+{"nct": "NCT01010633", "skip": "not_surprising"}
+{"nct": "NCT02208297", "skip": "not_surprising"}
+{"nct": "NCT00409188", "skip": "not_surprising"}
+{"nct": "NCT00076856", "skip": "not_surprising"}
+{"nct": "NCT00960115", "skip": "not_surprising"}
+{"nct": "NCT00157209", "skip": "not_surprising"}
+{"nct": "NCT00290589", "skip": "not_surprising"}
+{"nct": "NCT00004978", "skip": "not_surprising"}
+{"nct": "NCT01802385", "headline": "An antidepressant tested against a deadly fungal brain infection in HIV", "why": "Lab screens found that sertraline, a common antidepressant, kills Cryptococcus, a fungus that causes deadly meningitis in people with HIV.", "who": "Adults with HIV and cryptococcal meningitis.", "how": "Participants took sertraline or a placebo alongside standard antifungal treatment.", "measured": "survival at 18 weeks", "_drafted": "2026-12-16"}
+{"nct": "NCT00440596", "skip": "not_surprising"}
+{"nct": "NCT03741335", "skip": "not_surprising"}
+{"nct": "NCT03229499", "headline": "A breast cancer pill tested for high blood pressure in the lungs", "why": "Pulmonary arterial hypertension is more common in women, and estrogen may drive it. Anastrozole, a breast cancer drug, blocks the body from making estrogen.", "who": "Adults with pulmonary arterial hypertension.", "how": "Participants took anastrozole or a placebo for six months.", "measured": "how far they could walk in six minutes", "_drafted": "2026-12-16"}
+{"nct": "NCT03991988", "headline": "An asthma pill tested in early Alzheimer's disease", "why": "Montelukast, an asthma pill, blocks inflammatory signals (leukotrienes) that are raised in Alzheimer's brains. Animal studies suggested it calmed brain inflammation.", "who": "Adults with mild cognitive impairment or early Alzheimer's disease.", "how": "Participants took montelukast or a placebo daily for a year.", "measured": "the number of people with gut side effects over a year", "_drafted": "2026-12-16"}
+{"nct": "NCT06245902", "skip": "duplicate_story"}
+{"nct": "NCT01955707", "skip": "duplicate_story"}
+{"nct": "NCT03998618", "skip": "not_surprising"}
+{"nct": "NCT02865148", "skip": "not_surprising"}
+{"nct": "NCT02002533", "skip": "not_surprising"}
+{"nct": "NCT03560739", "skip": "mechanism_only"}
+{"nct": "NCT04667117", "skip": "population_only"}
+{"nct": "NCT02839564", "skip": "not_surprising"}
+{"nct": "NCT00697619", "skip": "not_surprising"}
+{"nct": "NCT01949116", "headline": "A low-dose arthritis drug tested to calm inflammation in HIV", "why": "Even on HIV medicines, ongoing inflammation raises the risk of heart disease. Low-dose methotrexate calms inflammation in rheumatoid arthritis.", "who": "Adults with HIV on antiretroviral medicines.", "how": "Participants took low-dose methotrexate or a placebo weekly.", "measured": "the number of people who reached a safety milestone over 36 weeks", "_drafted": "2026-12-16"}
+{"nct": "NCT00668434", "skip": "not_surprising"}
+{"nct": "NCT02343276", "skip": "routine_care"}
+{"nct": "NCT00768222", "skip": "mislinked"}
+{"nct": "NCT04668950", "skip": "not_surprising"}
+{"nct": "NCT05890586", "skip": "duplicate_story"}
+{"nct": "NCT03180294", "headline": "A quit-smoking pill tested for low sexual desire after cancer", "why": "Bupropion, an antidepressant and quit-smoking pill, boosts the brain chemical dopamine, which plays a part in desire. Low desire is common after breast and gynecologic cancers.", "who": "Women treated for breast or gynecologic cancer with low sexual desire.", "how": "Participants took bupropion at one of two strengths, or a placebo, for nine weeks.", "measured": "sexual desire scores after nine weeks", "_drafted": "2026-12-16"}
+{"nct": "NCT00530348", "skip": "not_surprising"}
+{"nct": "NCT01268046", "skip": "mechanism_only"}
+{"nct": "NCT02135419", "skip": "not_surprising"}
