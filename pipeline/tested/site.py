@@ -29,6 +29,7 @@ ROOT = Path(__file__).resolve().parent.parent
 SITE = ROOT / "site"
 STATIC = ROOT / "static"  # files copied as-is into site/assets (preview image, icon)
 SITE_URL = "https://the-untold-clinical-trials.vercel.app"  # link previews need full addresses
+OG_V = hashlib.sha256((STATIC / "og.png").read_bytes()).hexdigest()[:8] if (STATIC / "og.png").exists() else "1"
 SUPPRESS = ROOT / "suppress.txt"
 NAME = "The Untold Clinical Trials"
 TAGLINE = "Old drugs and everyday things, tested for new conditions"
@@ -538,14 +539,14 @@ def layout(title: str, body: str, depth: int, current: str = "", desc: str = "",
 <meta property="og:title" content="{e(title)}">
 <meta property="og:description" content="{e(d)}">
 <meta property="og:type" content="website">
-<meta property="og:image" content="{SITE_URL}/assets/og.png">
+<meta property="og:image" content="{SITE_URL}/assets/og.png?v={OG_V}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="{e(NAME)}: surprising treatments, tested on people">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{e(title)}">
 <meta name="twitter:description" content="{e(d)}">
-<meta name="twitter:image" content="{SITE_URL}/assets/og.png">
+<meta name="twitter:image" content="{SITE_URL}/assets/og.png?v={OG_V}">
 <link rel="icon" href="{up}assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
