@@ -61,3 +61,10 @@ the site if any page is missing the disclaimer or shows a dose.
 
 Private visit counting lives in `../analytics/` (see its README). The site only
 loads the tracker when `analytics-endpoint.txt` exists here.
+
+## Link preview image
+
+`static/og.png` (1200×630) is the picture shown when someone shares a link. Its
+source is `static/og.html`; after editing, render it with headless Chrome from a
+folder without a "?" in its path, at a 1200×630 window, and save over `og.png`.
+The build copies it and `static/favicon.svg` into `site/assets/`.

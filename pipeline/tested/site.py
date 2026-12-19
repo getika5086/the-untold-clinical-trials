@@ -27,6 +27,8 @@ from .text import COUNT_DOSE, DOSE
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = ROOT / "site"
+STATIC = ROOT / "static"  # files copied as-is into site/assets (preview image, icon)
+SITE_URL = "https://the-untold-clinical-trials.vercel.app"  # link previews need full addresses
 SUPPRESS = ROOT / "suppress.txt"
 NAME = "The Untold Clinical Trials"
 TAGLINE = "Old drugs and everyday things, tested for new conditions"
@@ -535,6 +537,16 @@ def layout(title: str, body: str, depth: int, current: str = "", desc: str = "",
 <meta property="og:site_name" content="{e(NAME)}">
 <meta property="og:title" content="{e(title)}">
 <meta property="og:description" content="{e(d)}">
+<meta property="og:type" content="website">
+<meta property="og:image" content="{SITE_URL}/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{e(NAME)}: surprising treatments, tested on people">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{e(title)}">
+<meta name="twitter:description" content="{e(d)}">
+<meta name="twitter:image" content="{SITE_URL}/assets/og.png">
+<link rel="icon" href="{up}assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
@@ -1107,6 +1119,8 @@ def build(date: str, out: Path = SITE, suppress: dict[str, str] | None = None) -
     (out / "assets" / "track.js").write_text(TRACK_JS)
     (out / "assets" / "search.js").write_text(SEARCH_JS)
     (out / "assets" / "index.json").write_text(index_json)
+    for f in ("og.png", "favicon.svg"):
+        shutil.copyfile(STATIC / f, out / "assets" / f)
     (out / "data").mkdir(parents=True, exist_ok=True)
     (out / "data" / "trials.json").write_text(json.dumps([public(c) for c in cards], indent=1))
     (out / "data" / "trials.csv").write_text(to_csv(cards))
