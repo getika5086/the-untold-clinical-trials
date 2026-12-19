@@ -56,3 +56,8 @@ Topic pages appear on their own once a topic reaches 8 trials.
 To take a card down, add `NCT… reason` to `suppress.txt` and rebuild: its page
 becomes a "removed" notice so old links keep working. The build refuses to write
 the site if any page is missing the disclaimer or shows a dose.
+
+## Analytics
+
+Private visit counting lives in `../analytics/` (see its README). The site only
+loads the tracker when `analytics-endpoint.txt` exists here.

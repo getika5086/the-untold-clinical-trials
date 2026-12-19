@@ -235,6 +235,7 @@ The limit, stated plainly on the How it works page: the plain-language descripti
 | W6 | Report / suggest | *As built:* "Report a problem" on the How it works page. *Planned:* pre-filled GitHub issues plus a no-account option |
 | W7 | Every page | Banner: "For curiosity and education only. Not medical advice. Talk to a clinician before changing any treatment." |
 | W8 | Removed trial | "Trial removed" page at the old URL (see pipeline) |
+| W9 | Page not found | A "Page not found" page for any missing address, with links to search and topics; each one is counted as an error |
 
 Each trial has a stable URL using its NCT ID (`/trial/NCT….html`). Topic and trial pages work without JavaScript; only search needs it.
 
@@ -255,9 +256,9 @@ Each trial has a stable URL using its NCT ID (`/trial/NCT….html`). Topic and t
 - **Reproducibility:** each release logs the registry pull date, snapshot location, thresholds and filters, and for each card the writing session's date and model. The cards file is kept with every release.
 - **Refresh:** scores and labels whenever a new snapshot is pulled; new cards in batches of 25–50 per writing session; hotfix rebuilds for the suppression list at any time.
 - **Accessibility:** WCAG 2.1 AA, checked with automated tools in CI on every release (axe or similar for markup, plus scripted keyboard-navigation tests). All text in the chosen colour theme meets AA contrast. *CI checks not set up yet.*
-- **Privacy and analytics:** no cookies and no personal data. Analytics, if any, are cookieless and aggregate-only (for example Plausible or GoatCounter). **Search text is never logged**, because a question about a condition can be health information. The search-hit metric is measured by recording only whether a search returned cards (yes/no), not what was typed.
+- **Privacy and analytics:** no cookies and no personal data. *Changed Dec 18, 2026:* our own cookieless analytics (no third party). The site sends page views, time on page, scroll depth, load time, links followed out, data downloads, errors and missing pages to a private Google Sheet through a Google Apps Script collector; a dashboard on the owner's Mac shows them by date (`analytics/`). No IP addresses are stored (the collector never sees them). A tab carries a random session ID in sessionStorage that ends when the tab closes; daily visitors are counted from a stored last-visit date, never an ID. **Search words and filters are recorded, but never with the session ID or anything else that links them to a visitor**, so a search can't be tied to one person's other activity. Visits are not recorded when the browser sends Global Privacy Control, or from bots. The How it works page says all of this. The earlier rule was that search text is never logged; it was relaxed because searches with no results are the best guide to which trials, topics and synonyms to add.
 - **Security:** a strict Content Security Policy; no third-party scripts other than the analytics script.
-- **Monitoring:** alerts are sent when a run fails, the release guard blocks a release, or the site is down. They are for information; the system recovers on its own (previous release stays live, next run retries).
+- **Monitoring:** visitors' browser errors and missing pages (404) appear in the analytics dashboard. Alerts are sent when a run fails, the release guard blocks a release, or the site is down. They are for information; the system recovers on its own (previous release stays live, next run retries).
 - **Openness:** code under MIT; data under CC0, attributing ClinicalTrials.gov. The dataset holds IDs, scores, labels and the generated card text, never PubMed abstracts.
 
 **Success metrics at 90 days**
@@ -296,7 +297,7 @@ The biggest risk is a reader treating a surprising single study as a treatment t
 | Static host file limits | Deploy fails as the site grows | Share images only for topic pages and top trials; Vercel chosen (974 files now) |
 | A running trial's status or dates change after the snapshot | Out-of-date "expected" dates | Each running trial shows the snapshot date and links to the current record; rebuilt with each new snapshot |
 
-ClinicalTrials.gov, PubMed metadata and OpenAlex data are public. Trial records contain no participant-level data. The site collects no personal or health data from visitors, logs no search text and needs no cookies.
+ClinicalTrials.gov, PubMed metadata and OpenAlex data are public. Trial records contain no participant-level data. The site collects no personal data from visitors and needs no cookies. Search words are logged without any link to a visitor (see Privacy and analytics).
 
 ## Milestones
 
@@ -348,7 +349,7 @@ What changed in this revision, and why:
 12. **Milestones** now have measurable exits, and the data spike answers the questions everything else depends on.
 13. **No human verification anywhere (Dec 10 revision).** Removed hand-checked samples, maintainer restores and manual unblocking. The release guard, report handling and restores all resolve automatically.
 14. **Zero-cost launch (Dec 13 revision).** Launch with 300 cards written in AI writing sessions instead of a paid model API. Removed the checker (judge) model, the audit model and semantic distance; G3 and G5 are now code checks, and the methodology page states what code can't catch. Added four noise filters and a 600-trial shortlist, from the data spike's finding that half the raw top 50 was noise. After the filters, 8,449 trials can be scored and about 60% of the shortlist's top 100 are real finds; the writing session drops the rest. Question pages cut from 50 to about 15 to match the card count.
-15. **Matched to what was built (Dec 18 revision).** Renamed to The Untold Clinical Trials. 939 trials published (579 finished, 360 running) from 3,180 read. Running trials added as "Still being tested". Question pages became 26 topic pages, filed by condition and the aim of the trial rather than the drug's usual use. Gate G9 (direction sentence) added and G8 extended to doses. The two multi-trial labels deferred. Search built as a custom in-browser index with filters on the home page. Public wording set: "we", "trials we picked", no product names, a generic AI note, short headings. Colour theme "Dusty Blue & Navy". Hosting on Vercel. P5, P9, the automatic report flow, the search test set and CI checks are still to build.
+15. **Matched to what was built (Dec 18 revision).** Renamed to The Untold Clinical Trials. 939 trials published (579 finished, 360 running) from 3,180 read. Running trials added as "Still being tested". Question pages became 26 topic pages, filed by condition and the aim of the trial rather than the drug's usual use. Gate G9 (direction sentence) added and G8 extended to doses. The two multi-trial labels deferred. Search built as a custom in-browser index with filters on the home page. Public wording set: "we", "trials we picked", no product names, a generic AI note, short headings. Colour theme "Dusty Blue & Navy". Hosting on Vercel. Private analytics (Google Sheet collector and local dashboard) with search words recorded unlinked. P5, P9, the automatic report flow, the search test set and CI checks are still to build.
 
 ## Sources
 

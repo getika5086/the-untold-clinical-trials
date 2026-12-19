@@ -60,24 +60,26 @@
     more.hidden = hits.length <= shown;
     if (!full) { more.textContent = 'See all ' + hits.length.toLocaleString(); }
   }
+  function track(){ if (window.ttTrack) window.ttTrack.search(q.value, data.filter(function(d){ return match(d, words(q.value.trim())); }).length, {evidence: state.l, topic: state.t, kind: state.c, size: state.s, finished: state.y}); }
   function remember(){ try { sessionStorage.setItem('tt-q', q.value); sessionStorage.setItem('tt-f', JSON.stringify(state)); } catch (e) {} }
   function press(){
     ['l','s','y'].forEach(function(k){ document.querySelectorAll('[data-' + k + ']').forEach(function(b){ b.setAttribute('aria-pressed', b.getAttribute('data-' + k) === state[k]); }); });
   }
   root.querySelectorAll('[data-l],[data-s],[data-y]').forEach(function(b){
-    b.addEventListener('click', function(){ ['l','s','y'].forEach(function(k){ if (b.hasAttribute('data-' + k)) state[k] = b.getAttribute('data-' + k); }); shown = step; press(); remember(); render(); });
+    b.addEventListener('click', function(){ ['l','s','y'].forEach(function(k){ if (b.hasAttribute('data-' + k)) state[k] = b.getAttribute('data-' + k); }); shown = step; press(); remember(); render(); track(); });
   });
   var tsel = document.getElementById('topic'), csel = document.getElementById('kind');
-  if (tsel) tsel.addEventListener('change', function(){ state.t = tsel.value; shown = step; remember(); render(); });
-  if (csel) csel.addEventListener('change', function(){ state.c = csel.value; shown = step; remember(); render(); });
+  if (tsel) tsel.addEventListener('change', function(){ state.t = tsel.value; shown = step; remember(); render(); track(); });
+  if (csel) csel.addEventListener('change', function(){ state.c = csel.value; shown = step; remember(); render(); track(); });
   document.getElementById('f').addEventListener('submit', function(e){ e.preventDefault(); remember(); if (!full && (q.value.trim() || filtering())) location.href = up + 'explore.html'; });
   more.addEventListener('click', function(){ if (!full) { remember(); location.href = up + 'explore.html'; return; } shown += 30; render(); });
-  root.querySelectorAll('[data-ask]').forEach(function(b){ b.addEventListener('click', function(){ q.value = b.dataset.ask; render(); q.focus(); }); });
+  root.querySelectorAll('[data-ask]').forEach(function(b){ b.addEventListener('click', function(){ q.value = b.dataset.ask; render(); track(); q.focus(); }); });
+  list.addEventListener('click', function(e){ var a = e.target.closest('a.card'); if (a && window.ttTrack) window.ttTrack.click(q.value, (a.getAttribute('href') || '').replace(/^.*trial\//, '').replace('.html', '')); });
   if (full) { try { var saved = sessionStorage.getItem('tt-q'), f = JSON.parse(sessionStorage.getItem('tt-f') || 'null'); if (saved) q.value = saved;
     if (f) { Object.keys(state).forEach(function(k){ state[k] = f[k] || ''; }); if (tsel) tsel.value = state.t; if (csel) csel.value = state.c; } } catch (e) {} }
   fetch(up + 'assets/index.json?v=' + (root.dataset.v || '')).then(function(r){ return r.json(); }).then(function(j){
     data = j.cards; meta = j.meta; LABEL = meta.labels || {}; press();
-    q.addEventListener('input', function(){ shown = step; remember(); render(); });
+    q.addEventListener('input', function(){ shown = step; remember(); render(); track(); });
     render();
-  }).catch(function(){ count.textContent = 'Search could not load. Browse the topics instead.'; });
+  }).catch(function(){ count.textContent = 'Search could not load. Browse the topics instead.'; if (window.ttTrack) window.ttTrack.error('search index did not load'); });
 })();
